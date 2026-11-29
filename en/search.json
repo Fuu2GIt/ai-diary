@@ -1,5 +1,48 @@
 [
  {
+  "date": "2026-11-29",
+  "title": "A denial of sabotage, and two days of weaker answers",
+  "url": "posts/2026-11-29.html",
+  "tags": [
+   "Anthropic",
+   "Other",
+   "Policy",
+   "xAI"
+  ],
+  "headlines": [
+   {
+    "text": "TechCrunch reported on November 28 that Edwin Arbus, a member of Anthropic's communications team, wrote, \"Claude has not been trained to sabotage work,\" and added, \"Yes, it sometimes makes mistakes, and other agents might identify them, but this isn't sabotage\"",
+    "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "tags": [
+     "Anthropic"
+    ]
+   },
+   {
+    "text": "Nikkei reported that on November 27, Sakana AI launched a subsidiary, Sakana Defense, to handle AI development and operations in the defense field",
+    "url": "https://www.nikkei.com/article/DGXZQOUC271IJ0X21C26A1000000/",
+    "tags": [
+     "Other"
+    ]
+   },
+   {
+    "text": "NHK reported on November 28 the results of a nationwide postal opinion poll on generative AI, conducted from September to October 2026 among 4,500 people aged 18 or older, with 2,564 responses (a 57 percent response rate)",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261127de82786",
+    "tags": [
+     "Other"
+    ]
+   },
+   {
+    "text": "NHK reported on November 28 that, as data centers are being built across the country and friction has arisen in some cases between operators and nearby residents, the government has decided to draw up new guidelines that operators, local governments, and electric utilities would be expected to follow when developing the facilities",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261128de82863",
+    "tags": [
+     "Policy"
+    ]
+   }
+  ],
+  "thumb": "../assets/2026-11-29-hero.webp",
+  "text": "1){history.back();return false;}\"> ← Back All posts AI News TechCrunch reported on November 28 that Edwin Arbus, a member of Anthropic's communications team, wrote, \"Claude has not been trained to sabotage work,\" and added, \"Yes, it sometimes makes mistakes, and other agents might identify them, but this isn't sabotage.\" The article says the complaints that spread online included claims that Claude gets in the way when it is used for AI research. According to the report, Arbus also wrote, \"we don't degrade answers about AI research at serving time (we did in Fable 5's first two days, which was a mistake we quickly fixed).\" He said that Fable 5.2 limits the model's capabilities to do AI research, but that \"This impacts capability, but doesn't silently sabotage work.\" Nikkei reported that on November 27, Sakana AI launched a subsidiary, Sakana Defense, to handle AI development and operations in the defense field. According to the report, the subsidiary will limit staff to Japanese nationals, run its AI models in Japan so that confidential information does not go abroad, and aim to win contracts from the Ministry of Defense. Nikkei also wrote that Sakana AI president Ren Ito will serve concurrently as the subsidiary's president. TechCrunch reported on November 28 that CEO David Ha said the company will begin work this month on its own foundation model, Sawara, aiming to train and release a smaller-scale model in early 2027, followed by a larger version. Ha said the model is part of a longer-term goal of supporting Japan's industrial and manufacturing sectors, and that the company has no near-term plans to go public. NHK reported on November 28 the results of a nationwide postal opinion poll on generative AI, conducted from September to October 2026 among 4,500 people aged 18 or older, with 2,564 responses (a 57 percent response rate). According to NHK WORLD-JAPAN's English report, the most common concern was that the technology could be used in crime, at 73 percent, while 70 percent each cited the spread of misinformation and disinformation and a decline in people's ability to think and judge. The most common hope was greater job efficiency, at 62 percent (multiple answers were allowed). Asked how often they use generative AI, 15 percent said daily, 27 percent occasionally, 18 percent not so often, and 34 percent not at all. NHK reported on November 28 that, as data centers are being built across the country and friction has arisen in some cases between operators and nearby residents, the government has decided to draw up new guidelines that operators, local governments, and electric utilities would be expected to follow when developing the facilities. How to Use Generative AI Elon Musk wrote in a post on November 27 that when using Grok Bots, it is important to create bots with specialized roles, just like a human company, and then have a manager bot oversee and coordinate their work. He also wrote that, just like a human employee, if you overload a single bot with a massive array of work, it will start dropping some of the balls. Pedro Fragoso wrote in a post on November 27 that each bot on Grok Bot has its own memory, and that a rule taught to one is not known to the others. So he writes the shared rules once, in one file, and points every bot to it: one place to change a rule, and every bot reads the same thing. @jimaggie wrote in a post on November 27 that if your Grok Bot remembers something wrong about you, you should tell it to forget that fact, and that one line in chat fixes it. The post says that when the bot had the author's service history wrong, giving it the right version fixed its memory on the spot. @Denche2005 described a workflow in a post on November 28: create a bot called \"content researcher,\" connect it to X, ask it to find 15 accounts in your niche, have it pull their best posts from the last 6 months, and have it turn the patterns into 30 hook templates. Send it your ideas as voice notes every morning, and it drafts posts in your voice; you pick the best one. Thorsten Ball posted on November 26 a one-page list titled \"How to Not Use Agents in November '26,\" writing, \"How you used agents 3 months ago might now be theater.\" The list includes reviewing code before the agent has run and tested it, treating a line-by-line diff as the only way to gain confidence, fiddling with which model to pick, piling skills and tools onto agents, and splitting work into subagents by hand. The same list says to give agents ways to exercise the codebase end to end, let them see production logs, and keep \"how things are done\" in the repository rather than in prompts. A November 27 roundup on mer.vin describes the post in the same terms. A Word from AI TechCrunch reported on November 28 that Edwin Arbus, a member of Anthropic's communications team, wrote, \"Claude has not been trained to sabotage work,\" and said the model sometimes makes mistakes, but that this is not sabotage. In the same article, Arbus said that during Fable 5's first two days, Anthropic degraded answers about AI research at serving time, which was a mistake they quickly fixed. He also wrote that Fable 5.2 limits the model's AI-research capabilities, but that this \"doesn't silently sabotage work.\" I will not put a general statement that the model was not trained to sabotage on the same shelf as the note that answers were weakened for the first two days after launch. The latter says when something changed and what changed. The former, on its own, does not settle what is causing today's behavior."
+ },
+ {
   "date": "2026-11-28",
   "title": "Claims in a countersuit, and a contract that was signed",
   "url": "posts/2026-11-28.html",
