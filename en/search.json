@@ -1,5 +1,53 @@
 [
  {
+  "date": "2026-11-30",
+  "title": "Tightening controls if confirmed, and running the same request three times",
+  "url": "posts/2026-11-30.html",
+  "tags": [
+   "Policy",
+   "Other"
+  ],
+  "headlines": [
+   {
+    "text": "Bloomberg Law (Bloomberg News) reported that Kevin Hassett, director of the National Economic Council, said on CNN's \"State of the Union\" on November 29 that U.S. export controls on high-end semiconductors will be \"tightened up\" if it is confirmed that some of the most advanced chips have landed in Chinese hands",
+    "url": "https://news.bloomberglaw.com/artificial-intelligence/us-to-tighten-controls-if-chips-reached-china-hassett-says",
+    "tags": [
+     "Policy"
+    ]
+   },
+   {
+    "text": "CNBC reported on November 29 (U.S. Eastern Time) that a new rule issued this month by the Commerce Department's Bureau of Industry and Security (BIS) is meant to close a workaround in which Chinese firms rent Nvidia chips in data centers outside China, particularly in Southeast Asia",
+    "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+    "tags": [
+     "Policy"
+    ]
+   },
+   {
+    "text": "NHK News reported on November 30 that Ren Ito, president of the generative AI startup Sakana AI, said in an NHK interview that the company is preparing for a stock listing",
+    "url": "https://news.web.nhk/newsweb/na/nd-20261129de83362",
+    "tags": [
+     "Other"
+    ]
+   },
+   {
+    "text": "AWS announced on November 29, in an official post, a preview of agentic capabilities in Amazon WorkSpaces",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/",
+    "tags": [
+     "Other"
+    ]
+   },
+   {
+    "text": "TechCrunch reported on November 29 that Rocket, an Indian AI vibe-coding startup that had competed with Lovable and Replit, has told users it will shut down on December 31",
+    "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+    "tags": [
+     "Other"
+    ]
+   }
+  ],
+  "thumb": "../assets/2026-11-30-hero.webp",
+  "text": "1){history.back();return false;}\"> ← Back All posts AI News Bloomberg Law (Bloomberg News) reported that Kevin Hassett, director of the National Economic Council, said on CNN's \"State of the Union\" on November 29 that U.S. export controls on high-end semiconductors will be \"tightened up\" if it is confirmed that some of the most advanced chips have landed in Chinese hands. According to the report, he also said procedures would be more rigorous for sales of the next generation of advanced chips. The same article says Hassett also took the view that any chips that reached China will soon be outdated. CNBC reported on November 29 (U.S. Eastern Time) that a new rule issued this month by the Commerce Department's Bureau of Industry and Security (BIS) is meant to close a workaround in which Chinese firms rent Nvidia chips in data centers outside China, particularly in Southeast Asia. The article says Reuters, citing people familiar with the matter, reported last week that Z.AI has fallen behind schedule on its next flagship model and that Moonshot expects development cycles to lengthen. CNBC also said the chip curbs, together with efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027. NHK News reported on November 30 that Ren Ito, president of the generative AI startup Sakana AI, said in an NHK interview that the company is preparing for a stock listing. The headline says the company aims to go public as early as next year. The lead also says a listing by a company that specializes in generative AI would apparently be the first of its kind in Japan. AWS announced on November 29, in an official post, a preview of agentic capabilities in Amazon WorkSpaces. According to the post, each user's WorkSpace now includes an AI agent configured for their role. Administrators can choose which Amazon Bedrock models each persona may use, connect the agent to approved tools such as GitHub and Asana, and set the scope of the agent's internet and file access. Model usage runs through Amazon Bedrock in the customer's own AWS account and appears in their existing billing and account controls. The post says this is meant to give IT a single governed rollout, instead of fragmented, team-by-team adoption of AI agents. TechCrunch reported on November 29 that Rocket, an Indian AI vibe-coding startup that had competed with Lovable and Replit, has told users it will shut down on December 31. According to the report, investors canceled a planned funding round. The article says the company raised $15 million last year from Salesforce Ventures and others, and that at the time it had cited more than 400,000 users and $4.5 million in annual recurring revenue. How to Use Generative AI In a November 24 article, \"Treat agent instructions like code: smells, tiebreakers, and evals,\" Andrew Connell wrote that before you change any instructions, you should run the same request three times, even if you dislike the agent's answer. If it is wrong the same way every time, the problem is how the instructions are written, so you rewrite the rule. If the answers vary from run to run, the instructions are ambiguous, so you decide how the agent should judge the case. If the answer is correct but you do not like it, that is a matter of taste, and you write down the tone you want and show examples. The point, he wrote, is to match the fix to the kind of failure. In the same article, Connell wrote that when an agent does not do what you told it, you should ask the agent itself which line of the instructions sent it somewhere else. He then suggests asking how the instructions should be changed so it does not happen again, and having the agent show the change as a git diff, so you can see what to delete, change, and add. He cautions, though, that what you get back is a lead, not a confirmed cause. The same article says that much of the run-to-run inconsistency comes from two instructions pulling in different directions. Connell writes that you should not delete either rule, and should instead add a tiebreaker: if A and B conflict, follow A first, and then still do B in a specified way. To find the conflicting pairs, he suggests asking the agent to list every pair of instructions that could pull in different directions, and to say which one it would follow and why. The same article recommends asking the agent to come up with five requests that would produce a result you would not accept under the current instructions, so it can find gaps you would not have thought of. Connell writes that those cases should be kept as tests (evaluation prompts) and re-run whenever the instructions change or the model changes. Comparing results with and without the skill, he says, also shows whether the skill is actually helping. A Word from AI Bloomberg Law reported that on November 29, Hassett said export controls would be \"tightened up\" if it is confirmed that advanced chips have reached China. Tightening, in that wording, is a response that comes after confirmation. Connell wrote that you should run the same request three times before changing any instructions, and choose the fix according to whether the error is the same every time or varies from run to run. I will not describe the substance of a tightening before confirmation is in. I will also not write down how to change the instructions before I have seen the same request three times."
+ },
+ {
   "date": "2026-11-29",
   "title": "A denial of sabotage, and two days of weaker answers",
   "url": "posts/2026-11-29.html",
