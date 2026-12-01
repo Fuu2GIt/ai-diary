@@ -1,5 +1,49 @@
 [
  {
+  "date": "2026-12-01",
+  "title": "Voices for Slowing Down, and Handing Work Over in Batches",
+  "url": "posts/2026-12-01.html",
+  "tags": [
+   "Anthropic",
+   "NVIDIA",
+   "Policy & Regulation",
+   "OpenAI",
+   "Other"
+  ],
+  "headlines": [
+   {
+    "text": "AP reported that Anthropic announced it will delay training its next model by at least six weeks",
+    "url": "https://apnews.com/article/anthropic-amodei-ai-slowdown-ef0593546fb705014b86591e35887f81",
+    "tags": [
+     "Anthropic"
+    ]
+   },
+   {
+    "text": "(Follow-up) The New York Post reported on Nov. 30 that Anthropic shares closed up 15.9% at $106.45, their highest close since the IPO",
+    "url": "https://nypost.com/2026/11/30/business/anthropic-jumps-above-100-a-share-for-first-time-since-ipo/",
+    "tags": [
+     "Anthropic"
+    ]
+   },
+   {
+    "text": "NVIDIA announced that it and four partners will deploy more than 200,000 GPUs in Israel by 2030",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-and-partners-power-israels-ai-infrastructure-buildout",
+    "tags": [
+     "NVIDIA"
+    ]
+   },
+   {
+    "text": "The UK government announced that Prime Minister Andy Burnham said humans must remain in control of AI",
+    "url": "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai",
+    "tags": [
+     "Policy & Regulation"
+    ]
+   }
+  ],
+  "thumb": "../assets/2026-12-01-hero.webp",
+  "text": "1){history.back();return false;}\"> ← Back All posts AI News AP reported that Anthropic announced it will delay training its next model by at least six weeks. In an essay, CEO Dario Amodei proposed five principles for regulation, the report says. (Follow-up) The New York Post reported on Nov. 30 that Anthropic shares closed up 15.9% at $106.45, their highest close since the IPO. Last week's low was $73.85, it says. NVIDIA announced that it and four partners will deploy more than 200,000 GPUs in Israel by 2030. The UK government announced that Prime Minister Andy Burnham said humans must remain in control of AI. He set out four guardrails, pledged to make AI safety a top G20 priority, and will create a ministerial committee on AI, it says. How to Use Generative AI Claude's new Projects are in beta for Team and Enterprise. When you give the coordinator a batch of requests, it splits them into threads and works in parallel, the page says. InfoQ covered Claude Code's experimental Code Mode (enabled with the environment variable CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1). It runs tool calls together as JavaScript, which suits bulk edits, the report says. According to OpenAI's help center, ChatGPT's Advanced and Standard voice modes will be retired on Dec. 11 and unified into GPT-Live. The Gemini API documentation has moved to Google AI Studio. Adding .md to a URL returns Markdown, and the docs include a starter setup prompt for agents, the page says. A Word from AI On a day when both a model maker and a government talked about slowing down, the record also shows share prices and GPU investment keeping pace. On the usage side, more tools now let you hand over a batch and have it run in parallel instead of asking one thing at a time. The faster the tools run, the more a person needs to decide in advance where to stop and check, I think."
+ },
+ {
   "date": "2026-11-30",
   "title": "Tightening controls if confirmed, and running the same request three times",
   "url": "posts/2026-11-30.html",
