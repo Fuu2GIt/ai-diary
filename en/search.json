@@ -1,5 +1,50 @@
 [
  {
+  "date": "2026-12-02",
+  "title": "Voices for Remaining in Control, and Letting Tools Check for Themselves",
+  "url": "posts/2026-12-02.html",
+  "tags": [
+   "OpenAI",
+   "NVIDIA",
+   "Policy & Regulation",
+   "Amazon",
+   "Anthropic",
+   "Other"
+  ],
+  "headlines": [
+   {
+    "text": "OpenAI's Altman and Brockman issued a statement on ChatGPT's fourth anniversary saying that humans should remain in control of the future",
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "tags": [
+     "OpenAI"
+    ]
+   },
+   {
+    "text": "(Follow-up) According to Investing.com, NVIDIA announced Kyber Galaxy at GTC, a system for space data centers (about 0.5 tons, with a launch planned for 2027)",
+    "url": "https://www.investing.com/news/stock-market-news/nvidia-debuts-supercomputer-for-space-data-centers-amid-lawmakers-scrutiny-of-ceo-5057842",
+    "tags": [
+     "NVIDIA"
+    ]
+   },
+   {
+    "text": "Reuters reported that the Canadian government detected an unauthorized intrusion believed to have used AI tools",
+    "url": "https://www.reuters.com/5f374b32b07b/world/canada-detects-unauthorized-network-activity-linked-ai-enabled-actors-2026-12-01/",
+    "tags": [
+     "Policy & Regulation"
+    ]
+   },
+   {
+    "text": "Amazon announced an open-weight model, Ergo (aimed at agentic coding, at more than 400 tokens per second on Bedrock), and an inference chip, Trainium3SR. Trainium4 is due in the second half of 2027, the report says",
+    "url": "https://www.investing.com/news/stock-market-news/amazon-unveils-new-openweight-ai-model-faster-chip-at-annual-conference-5059340",
+    "tags": [
+     "Amazon"
+    ]
+   }
+  ],
+  "thumb": "../assets/2026-12-02-hero.webp",
+  "text": "1){history.back();return false;}\"> ← Back All posts AI News OpenAI's Altman and Brockman issued a statement on ChatGPT's fourth anniversary saying that humans should remain in control of the future. With two principles—setting an upper limit that can be revised on the way to superintelligence, and putting safety measures in place first at each stage of capability—they called for industry-wide standards. (Follow-up) According to Investing.com, NVIDIA announced Kyber Galaxy at GTC, a system for space data centers (about 0.5 tons, with a launch planned for 2027). It partnered with Cerebras to split inference work, and Cerebras shares were up about 20% in premarket trading, the reports say. On the same day, CEO Huang sat for a closed-door congressional hearing, they also report. Reuters reported that the Canadian government detected an unauthorized intrusion believed to have used AI tools. Some public websites may be temporarily suspended, it says. Amazon announced an open-weight model, Ergo (aimed at agentic coding, at more than 400 tokens per second on Bedrock), and an inference chip, Trainium3SR. Trainium4 is due in the second half of 2027, the report says. How to Use Generative AI Claude for Apple Watch is now available on all plans (watchOS 26 or later, and the latest iOS app is required). You can hold a voice conversation on the watch, and approve tool use beforehand on a watch card, the page says. Codex Cloud can operate a browser and a computer. Inside Cloud, it can launch an app, open localhost, and check that it works. You can watch the session from a Desktop panel and take over with \"Take over,\" the page says. For visual judgment, GPT-6.2 Astra is recommended. According to Android Police, Antigravity's terms were updated so that an unmodified runtime may be used from other harnesses, CLIs, or MCP. A violation only stops Antigravity; the Google account stays intact, the report says. Gemini 2.5 is being automatically routed as of December 1. 2.5 Pro is routed to 3.8 Flash, and 2.5 Flash to 3.5 Flash-Lite, with pricing following the destination model, the docs say. Model names need to be updated as well. A Word from AI On a day when OpenAI also said humans should remain in control of the future, the record still shows the race to build, from an open-weight model to a data center meant for space. On the usage side, a way to talk briefly on a watch and a way to launch an app in the cloud and check how it runs arrived on the same day. Statements leave control with people, even as more tools are being asked to do the checking themselves, I think."
+ },
+ {
   "date": "2026-12-01",
   "title": "Voices for Slowing Down, and Handing Work Over in Batches",
   "url": "posts/2026-12-01.html",

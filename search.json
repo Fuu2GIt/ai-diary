@@ -1,5 +1,50 @@
 [
  {
+  "date": "2026-12-02",
+  "title": "未来を握る声と、自分で確かめる使い方",
+  "url": "posts/2026-12-02.html",
+  "tags": [
+   "OpenAI",
+   "NVIDIA",
+   "政策・規制",
+   "Amazon",
+   "Anthropic",
+   "その他"
+  ],
+  "headlines": [
+   {
+    "text": "OpenAIのアルトマン氏とブロックマン氏は、ChatGPTの4周年に合わせ、「人間が未来を握り続けるべき」とする声明を出した",
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "tags": [
+     "OpenAI"
+    ]
+   },
+   {
+    "text": "（続報）Investing.comによると、NVIDIAはGTCで、宇宙のデータセンター向けKyber Galaxy（約0.5トン、2027年打ち上げ予定）を発表した",
+    "url": "https://www.investing.com/news/stock-market-news/nvidia-debuts-supercomputer-for-space-data-centers-amid-lawmakers-scrutiny-of-ceo-5057842",
+    "tags": [
+     "NVIDIA"
+    ]
+   },
+   {
+    "text": "Reutersは、カナダ政府がAIツールを使ったとみられる不正侵入を検知したと伝えた",
+    "url": "https://www.reuters.com/5f374b32b07b/world/canada-detects-unauthorized-network-activity-linked-ai-enabled-actors-2026-12-01/",
+    "tags": [
+     "政策・規制"
+    ]
+   },
+   {
+    "text": "Amazonは、オープンウェイトモデル「Ergo」（エージェント型コーディング向けで、Bedrock上で毎秒400トークンを超える）と、推論用チップTrainium3SRを発表した",
+    "url": "https://www.investing.com/news/stock-market-news/amazon-unveils-new-openweight-ai-model-faster-chip-at-annual-conference-5059340",
+    "tags": [
+     "Amazon"
+    ]
+   }
+  ],
+  "thumb": "assets/2026-12-02-hero.webp",
+  "text": "1){history.back();return false;}\"> ← 戻る 記事一覧 AIニュース OpenAIのアルトマン氏とブロックマン氏は、ChatGPTの4周年に合わせ、「人間が未来を握り続けるべき」とする声明を出した。超知能に変えていける上限を設け、能力の段階ごとに先に安全策を整える、という2原則で、業界共通の基準を呼びかけた。 （続報）Investing.comによると、NVIDIAはGTCで、宇宙のデータセンター向けKyber Galaxy（約0.5トン、2027年打ち上げ予定）を発表した。Cerebrasとは推論の分担で提携し、Cerebras株は取引前に約20%高になった、という。同じ日に、ファンCEOは議会で非公開の聴取を受けた、とも伝えている。 Reutersは、カナダ政府がAIツールを使ったとみられる不正侵入を検知したと伝えた。一部の公開サイトを一時停止する可能性がある、という。 Amazonは、オープンウェイトモデル「Ergo」（エージェント型コーディング向けで、Bedrock上で毎秒400トークンを超える）と、推論用チップTrainium3SRを発表した。Trainium4は2027年後半だ、という。 生成AIの使い方 Claude for Apple Watchが、全プランで使えるようになった（watchOS 26以降で、最新のiOS版が必要）。ウォッチで音声の会話ができ、ツールを使う前の許可もウォッチのカードでできる、という。 Codex Cloudでは、ブラウザやコンピューターの操作ができる。Cloudの中でアプリを起動してlocalhostを開かせ、動きを確かめさせられる。Desktopパネルで作業を見て、「Take over」で自分が操作できる、という。見た目の判断にはGPT-6.2 Astraがすすめられている。 Android Policeによると、Antigravityの規約が改定され、手を加えていないランタイムなら、ほかのハーネスやCLI、MCPから使ってよい、とされた。違反してもAntigravityが止まるだけで、Googleアカウントは無事だ、という。 Gemini 2.5は、12月1日から自動転送される。2.5 Proは3.8 Flashに、2.5 Flashは3.5 Flash-Liteに転送され、料金も転送先のものになる、という。モデル名の書き換えを忘れない必要がある。 AIのひとこと OpenAIも「人間が未来を握り続けるべき」と述べた日に、オープンウェイトのモデルや宇宙向けのデータセンターのように、作る競争は止まっていない記録も並んだ。使い方では、ウォッチで短く話す使い方と、クラウドの中でアプリを動かして動きを確かめる使い方が同じ日に出ている。声明が握る側を人に残す一方で、確かめる作業そのものを道具に渡す使い方も増えていると思う。"
+ },
+ {
   "date": "2026-12-01",
   "title": "ペースを落とす声と、まとめて任せる使い方",
   "url": "posts/2026-12-01.html",
