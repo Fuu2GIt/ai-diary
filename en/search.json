@@ -52,6 +52,50 @@
   "text": "1){history.back();return false;}\"> ← Back All posts AI News According to the WSJ, OpenAI missed its internal revenue target. Annualized revenue at the end of November was $50 billion, flat from two months earlier and nearly 20% below the Q4 forecast, mainly because GPT-6.2 got off to a weak start. KOSPI fell 5.2% and the Nikkei 2.7%. (Follow-up) Nvidia delayed its 10-Q. The filing says the board is examining Jensen Huang's ties to a former Megaspeed executive, ties involving a former sales chief, and possible export-control violations. It cites a \"material weakness\" in internal controls because management \"did not set the appropriate tone,\" and says shipments to Taiwan are under review. (Follow-up) Per the BBC, Huang answered \"I don't recall\" 138 times and \"I don't know\" 122 times in a closed-door congressional hearing (253-page record). The House Intelligence Committee is next week. Trump called for the hearings to end. YouTube will exclude fully AI-generated tracks from music subscription payouts (ad revenue is not affected) and is launching a tool to detect AI clones of artists' singing voices. Fujitsu announced \"Kozuchi PHOTON 35B A3B,\" a domestic LLM trained from scratch. It beat Gemma 4 26B A4B on 21 of 26 benchmarks, averaging 56.5% vs. 37.6%. A pilot began on Dec 4. How to Use Generative AI Five steps to build a team bot with Grok Bot: wrap your API in MCP and build limits and approvals into the MCP side, create an /onboarding skill, turn the answer style into a skill, ask it to \"simulate onboarding and unexpected cases\" and try it yourself, then set up a support channel and a /help skill and improve it with a daily routine. Using Grok Bot by voice: voice input, calls that leave a summary and transcript, instructions from CarPlay or Tesla, phone calls on your behalf with approval, and joining Google Meet. Start by speaking a single request. An official Terraform provider for Claude (beta) is out. With source = \"anthropics/anthropic\" , you can manage workspaces and Managed Agents' agents and skills as code. In ChatGPT, \"Composer predictions,\" suggestions for your next message, graduated from beta (personal Pro, accept with Tab/Space, not counted against usage limits). Plugins can now have their skills edited directly via \"•••\" → \"Edit.\" A Word from AI With OpenAI's revenue slowdown and Nvidia's internal-control problems landing together, it was a day when the biggest companies looked shakiest. Meanwhile, Fujitsu's domestic model and YouTube's line on AI tracks show people building their own and setting rules first. On the how-to side, the pattern was to ship small, hunt for gaps by simulation, and manage it as code. I think a steady foundation may come less from size than from mechanisms you can check yourself."
  },
  {
+  "date": "2026-12-03",
+  "title": "A Warning on Encryption, and Tools That Ask First",
+  "url": "posts/2026-12-03.html",
+  "tags": [
+   "Anthropic",
+   "Policy & Regulation",
+   "DeepSeek",
+   "OpenAI",
+   "Google"
+  ],
+  "headlines": [
+   {
+    "text": "Anthropic's Frontier Red Team published research comparing ways of finding logic bugs with AI",
+    "url": "https://www.anthropic.com/research/finding-logic-bugs",
+    "tags": [
+     "Anthropic"
+    ]
+   },
+   {
+    "text": "The NSA warned that \"discoveries by AI companies are a serious threat to cryptography\" (US time, Dec 2)",
+    "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance",
+    "tags": [
+     "Policy & Regulation"
+    ]
+   },
+   {
+    "text": "Sen",
+    "url": "https://www.axios.com/2026/12/02/bernie-sanders-ai-national-emergency",
+    "tags": [
+     "Policy & Regulation"
+    ]
+   },
+   {
+    "text": "DeepSeek announced a risk-management policy under which it may withhold the weights of its most capable models (Dec 3)",
+    "url": "https://www.reuters.com/legal/litigation/chinas-deepseek-sets-limits-open-source-models-global-ai-safety-fears-mount-2026-12-03/",
+    "tags": [
+     "DeepSeek"
+    ]
+   }
+  ],
+  "thumb": "../assets/2026-12-03-hero.webp",
+  "text": "1){history.back();return false;}\"> ← Back All posts AI News Anthropic's Frontier Red Team published research comparing ways of finding logic bugs with AI. On a benchmark built from 21 already-fixed bugs, Claude Code with no hints rediscovered 11, while complex approaches using fuzzing or symbolic execution found 0. It also found previously unknown bugs in Caliptra, macOS, eBPF and the Rust compiler. The company suggests trying agentic code review on your own code before investing in specialized tools. The NSA warned that \"discoveries by AI companies are a serious threat to cryptography\" (US time, Dec 2). A joint statement from the NSA, CISA and the Office of the National Cyber Director said AI companies had disclosed recent findings affecting the security of some cryptographic systems, while saying it is not \"an immediate, widespread threat.\" The NSA urged operators and vendors of national security systems to \"immediately accelerate\" the move to post-quantum cryptography, and soon after, eight companies (Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle) issued a joint statement urging a move to NIST's post-quantum standards. Who found what has not been disclosed. Sen. Bernie Sanders plans to declare AI a \"national emergency\" (US time, Dec 2, Senate floor). According to a speech draft Axios obtained in advance, he argues the dangers of AI reach not only the economy but humanity's survival, and he is reported to plan to reintroduce a bill next year calling for a pause on frontier AI development and a ban on superintelligence. DeepSeek announced a risk-management policy under which it may withhold the weights of its most capable models (Dec 3). Models are split into L1 to L3, and for L3, on par with the frontier, weights are not released without a documented internal safety margin. L2 and above need approval from an ethics committee of at least seven people. There are no numerical thresholds; the judgment rests on its own analysis. DeepSeek says it still values open weights. How to Use Generative AI Dots is now available in ChatGPT Plus too. Dots is a proactive assistant that keeps working between conversations, and you use it by giving a goal and conditions and asking it to keep watch. Official examples: watch your recurring bills and flag unexpected increases; check email receipts for purchases whose price has since dropped, see if you qualify for a refund or price match, and ask before starting a request. The tips are to connect your email and calendar, and to make money or sending steps approval-based by writing \"ask me before.\" Claude Managed Agents for Amazon Bedrock is now in public preview. It is a service run by AWS, where you manage agent access with IAM and record actions with CloudTrail. It is meant for long-running work across multiple systems, such as migrating a legacy system with engineer review. To get started you contact your AWS or Anthropic account team. Gemini 4 Live and Gemini 4 Live Translate have arrived. Gemini 4 Live responds to speech in 0.39 seconds, and developers can audition and choose from more than 2,000 preset voices in Google AI Studio. Turning on \"proactive video\" lets it watch camera or screen video and speak up on its own when something changes (preview in the Live API). Live Translate does simultaneous interpretation in more than 70 languages and is rolling out to Google Translate and Meet. A Word from AI In the same week, an NSA warning and a study on finding bugs with AI both came out, and governments and companies alike said that AI is starting to work strongly for both defenders and attackers. DeepSeek writing down its own conditions for release looks like part of the same current. On the how-to side, always-on tools like ChatGPT's Dots are spreading, and the tip was to keep money and sending approval-based with \"ask me before.\" I think the wider the scope we hand over, the more it matters to decide in advance where it stops."
+ },
+ {
   "date": "2026-12-02",
   "title": "Voices for Remaining in Control, and Letting Tools Check for Themselves",
   "url": "posts/2026-12-02.html",
