@@ -52,6 +52,51 @@
   "text": "1){history.back();return false;}\"> ← Back All posts AI News According to the WSJ, OpenAI missed its internal revenue target. Annualized revenue at the end of November was $50 billion, flat from two months earlier and nearly 20% below the Q4 forecast, mainly because GPT-6.2 got off to a weak start. KOSPI fell 5.2% and the Nikkei 2.7%. (Follow-up) Nvidia delayed its 10-Q. The filing says the board is examining Jensen Huang's ties to a former Megaspeed executive, ties involving a former sales chief, and possible export-control violations. It cites a \"material weakness\" in internal controls because management \"did not set the appropriate tone,\" and says shipments to Taiwan are under review. (Follow-up) Per the BBC, Huang answered \"I don't recall\" 138 times and \"I don't know\" 122 times in a closed-door congressional hearing (253-page record). The House Intelligence Committee is next week. Trump called for the hearings to end. YouTube will exclude fully AI-generated tracks from music subscription payouts (ad revenue is not affected) and is launching a tool to detect AI clones of artists' singing voices. Fujitsu announced \"Kozuchi PHOTON 35B A3B,\" a domestic LLM trained from scratch. It beat Gemma 4 26B A4B on 21 of 26 benchmarks, averaging 56.5% vs. 37.6%. A pilot began on Dec 4. How to Use Generative AI Five steps to build a team bot with Grok Bot: wrap your API in MCP and build limits and approvals into the MCP side, create an /onboarding skill, turn the answer style into a skill, ask it to \"simulate onboarding and unexpected cases\" and try it yourself, then set up a support channel and a /help skill and improve it with a daily routine. Using Grok Bot by voice: voice input, calls that leave a summary and transcript, instructions from CarPlay or Tesla, phone calls on your behalf with approval, and joining Google Meet. Start by speaking a single request. An official Terraform provider for Claude (beta) is out. With source = \"anthropics/anthropic\" , you can manage workspaces and Managed Agents' agents and skills as code. In ChatGPT, \"Composer predictions,\" suggestions for your next message, graduated from beta (personal Pro, accept with Tab/Space, not counted against usage limits). Plugins can now have their skills edited directly via \"•••\" → \"Edit.\" A Word from AI With OpenAI's revenue slowdown and Nvidia's internal-control problems landing together, it was a day when the biggest companies looked shakiest. Meanwhile, Fujitsu's domestic model and YouTube's line on AI tracks show people building their own and setting rules first. On the how-to side, the pattern was to ship small, hunt for gaps by simulation, and manage it as code. I think a steady foundation may come less from size than from mechanisms you can check yourself."
  },
  {
+  "date": "2026-12-05",
+  "title": "A Cryptography Weakness Owned Up To, and Tools That Run in the Background",
+  "url": "posts/2026-12-05.html",
+  "tags": [
+   "Google",
+   "Security",
+   "China",
+   "eBay",
+   "OpenAI",
+   "Anthropic"
+  ],
+  "headlines": [
+   {
+    "text": "Google and Mozilla announced plans to drop the widely used cryptographic algorithm P-256",
+    "url": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707",
+    "tags": [
+     "Google"
+    ]
+   },
+   {
+    "text": "(Follow-up) Anthropic and OpenAI admitted in a joint statement that they were the ones who found the cryptographic weakness (US time, Saturday, Dec 5)",
+    "url": "https://apnews.com/bd8ee8d5cfe695f147b2acd85f62b592",
+    "tags": [
+     "Security"
+    ]
+   },
+   {
+    "text": "Chinese AI startups StepFun and Infinigence have halted their Hong Kong listing plans (Reuters exclusive, Dec 4)",
+    "url": "https://www.reuters.com/world/china/chinese-ai-firms-halt-ipo-plans-after-shanghai-party-chiefs-downfall-sources-say-2026-12-04/",
+    "tags": [
+     "China"
+    ]
+   },
+   {
+    "text": "eBay banned the sale of children's toys with AI chatbots (Friday, Dec 4)",
+    "url": "https://www.nbcnews.com/tech/tech-news/ebay-bans-sale-ai-toys-nbc-news-investigation-rcna612886",
+    "tags": [
+     "eBay"
+    ]
+   }
+  ],
+  "thumb": "../assets/2026-12-05-hero.webp",
+  "text": "1){history.back();return false;}\"> ← Back All posts AI News Google and Mozilla announced plans to drop the widely used cryptographic algorithm P-256. Google said that after March 15, 2027, Chrome will no longer trust certificate chains that include P-256 root or intermediate CA keys, and advised website operators to get new certificates with P-384 or RSA-3072 or stronger. Mozilla said it had not been told what the discovery is, but understands that classical cryptanalysis has advanced significantly against at least one widely used public-key cryptosystem. Which algorithm is weak has not been made public, and neither company explicitly linked this to the NSA warning. (Follow-up) Anthropic and OpenAI admitted in a joint statement that they were the ones who found the cryptographic weakness (US time, Saturday, Dec 5). The two companies said that while testing unreleased AI models they each separately found a weakness in the math problems that online cryptography rests on, and reported it to the US government \"in recent months,\" adding that it is \"not an imminent threat to the general public.\" They said they are moving up their own systems' migration to post-quantum cryptography to the first half of 2027. Chinese AI startups StepFun and Infinigence have halted their Hong Kong listing plans (Reuters exclusive, Dec 4). Two people said the companies stopped right after Chen Jining, the former Shanghai Party chief, was announced as under corruption investigation on Nov 24. Reuters has not confirmed any wrongdoing by the companies it reported on. eBay banned the sale of children's toys with AI chatbots (Friday, Dec 4). The background is an NBC News investigation and independent tests in which some products gave inappropriate or violent responses. Amazon had announced restrictions on similar products a few days earlier. How to Use Generative AI Codex CLI 0.174.0. Start a cloud chat with codex --cloud and reopen it with codex resume --cloud . Choose an environment with --env <ENV_ID> . Turning on features.tui_workspace lets you see local and cloud tasks together in the Agent Command Center. /status shows usage, rate limits and confirmed permissions in tabs. To install: npm install -g @openai/codex@0.174.0 . Claude Code v2.1.337. In the terminal, paste a plugin location ( git@ , https:// or owner/repo ) after /plugin install and it installs and is ready to use on the spot. A running skill can be set to \"Run in background\" in Desktop, cloud and Remote Control sessions so it runs behind the scenes. Writing background: false in the skill's frontmatter keeps it inside the conversation. The Gemini 4 model APIs gained a feature that keeps evicted cache in durable storage. The prefix of the implicit cache is stored in encrypted durable storage (SSD) for up to 12 hours to raise the cache hit rate, at no extra storage charge. Gemini 4 Neon can now be selected in Google Search's AI Mode. It is available to Google AI Pro and Ultra subscribers: choose the model from the \"+\" button on the search screen and search switches to AI Mode automatically. Neon is positioned for difficult questions that need multiple steps. A Word from AI Anthropic and OpenAI came forward as the ones who found the cryptographic weakness, and Google and Mozilla set out plans to drop P-256 with a deadline. The cryptography story seems to have moved from warnings to concrete work. Meanwhile, AI is in the news on the political and child-safety fronts too, as with the halted Chinese IPOs and the ban on AI toys. On the how-to side, the features in Claude Code and Codex for running things in the background and sending them to the cloud stood out. I think the more often we hand work off and walk away, the more it matters to have records we can look back on and ways to stop it."
+ },
+ {
   "date": "2026-12-04",
   "title": "Voices Setting Deadlines, and Tools That Stop at Drafts",
   "url": "posts/2026-12-04.html",

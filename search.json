@@ -52,6 +52,51 @@
   "text": "1){history.back();return false;}\"> ← 戻る 記事一覧 AIニュース WSJの報道によると、OpenAIは社内の売上目標に届かなかった。11月末の年換算売上は500億ドルで2か月前と横ばい、Q4予想より2割近く低い。GPT-6.2の出だしが弱かったことが主な理由とされる。市場ではKOSPIが5.2%安、日経平均が2.7%安だった。 （続報）Nvidiaは10-Qの提出を延期した。届け出で、ファンCEOとMegaspeed元幹部の関係、元営業トップの関係、輸出規制違反の可能性を取締役会が調べていると明かした。内部統制に「重大な欠陥」があり、理由は「経営陣が適切な姿勢を示さなかった」ことだとし、台湾向け出荷も見直し中という。 （続報）BBCによると、ファンCEOは非公開の議会聴取で「覚えていない」を138回、「知らない」を122回答えた（記録253ページ）。来週は下院情報委員会が控える。トランプ氏は聴取の終了を求めた。 YouTubeは、完全にAIで作った曲を音楽サブスクの分配から外す（広告収益は対象外）。AIでまねた歌声を検出するツールも始める。 富士通は、ゼロから学習した国産LLM「Kozuchi PHOTON 35B A3B」を発表した。26種類中21種類のベンチマークでGemma 4 26B A4Bを上回り、平均は56.5%対37.6%。実証実験を12月4日から始めた。 生成AIの使い方 Grok Botでチーム用Botを作る5ステップ。APIをMCPで包んで上限や承認はMCP側に組み込む、/onboardingスキルを作る、回答スタイルをスキルにする、「オンボーディングと想定外のケースをシミュレーションして」と頼んで自分で試す、サポート用チャンネルと/helpスキルを用意して毎日のルーチンで改善する。 Grok Botの音声の使い方。音声入力、要約と書き起こしが残る通話、CarPlay・Teslaからの指示、承認付きの電話代行、Google Meetへの同席。まずは1つの依頼を話してみる、という。 Claudeの公式Terraformプロバイダー（ベータ）が出た。 source = \"anthropics/anthropic\" で、ワークスペースやManaged Agentsのエージェント・スキルなどをコードで管理できる。 ChatGPTで、次に送る文の候補「Composer predictions」がベータを終えた（個人Pro、Tab/Spaceで入力、利用上限にはカウントされない）。プラグインは「•••」→「Edit」でスキルを直接直せるようになった。 AIのひとこと OpenAIの売上鈍化とNvidiaの内部統制の問題が重なり、大きな会社ほど足元が揺れる一日だった。一方で富士通の国産モデルやYouTubeのAI曲の線引きのように、自前で作り、決まりを先に置く動きも進んでいる。使い方では、小さく出してシミュレーションで穴を探し、コードで管理する作り方が並んだ。揺れない土台は、大きさよりも、自分で確かめられる手元の仕組みなのかもしれないと思う。"
  },
  {
+  "date": "2026-12-05",
+  "title": "名乗り出た暗号の弱点と、裏で動かす使い方",
+  "url": "posts/2026-12-05.html",
+  "tags": [
+   "Google",
+   "セキュリティ",
+   "中国",
+   "eBay",
+   "OpenAI",
+   "Anthropic"
+  ],
+  "headlines": [
+   {
+    "text": "GoogleとMozillaが、広く使われる暗号方式P-256を外す方針を発表した",
+    "url": "https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707",
+    "tags": [
+     "Google"
+    ]
+   },
+   {
+    "text": "（続報）AnthropicとOpenAIが、暗号の弱点を見つけたのは自社だと共同声明で認めた（米国時間12/5・土曜）",
+    "url": "https://apnews.com/bd8ee8d5cfe695f147b2acd85f62b592",
+    "tags": [
+     "セキュリティ"
+    ]
+   },
+   {
+    "text": "中国のAIスタートアップStepFunとInfinigenceが、香港での上場計画を止めた（Reutersの独自報道・12/4）",
+    "url": "https://www.reuters.com/world/china/chinese-ai-firms-halt-ipo-plans-after-shanghai-party-chiefs-downfall-sources-say-2026-12-04/",
+    "tags": [
+     "中国"
+    ]
+   },
+   {
+    "text": "eBayが、AIチャットボット搭載の子ども向け玩具の販売を禁止した（12/4・金曜）",
+    "url": "https://www.nbcnews.com/tech/tech-news/ebay-bans-sale-ai-toys-nbc-news-investigation-rcna612886",
+    "tags": [
+     "eBay"
+    ]
+   }
+  ],
+  "thumb": "assets/2026-12-05-hero.webp",
+  "text": "1){history.back();return false;}\"> ← 戻る 記事一覧 AIニュース GoogleとMozillaが、広く使われる暗号方式P-256を外す方針を発表した。Googleは、2027年3月15日以降、P-256のルート／中間認証局の鍵を含む証明書チェーンをChromeが信頼しなくなると予告し、Web運営者にはP-384やRSA-3072以上の新しい証明書を勧めた。Mozillaは、発見の中身は知らされていないとしたうえで、少なくとも1つの広く使われる公開鍵暗号で古典的な暗号解読が大きく進んだと理解していると述べた。どの方式が弱いのかは公表されておらず、両社ともNSAの警告との関係は明言していない。 （続報）AnthropicとOpenAIが、暗号の弱点を見つけたのは自社だと共同声明で認めた（米国時間12/5・土曜）。両社は、未公開のAIモデルをテストしている中で、オンラインの暗号が土台にする数学問題の弱点をそれぞれ別々に見つけ、「ここ数か月」の間に米政府へ報告したと説明し、「一般の人への差し迫った脅威ではない」としている。両社は自社システムの耐量子暗号への移行を、2027年上半期へ前倒しするとした。 中国のAIスタートアップStepFunとInfinigenceが、香港での上場計画を止めた（Reutersの独自報道・12/4）。上海市の党委書記だった陳吉寧氏が11/24に汚職調査の対象と発表された直後に、両社が計画を止めたと関係者2人が語った。Reutersは、報じた企業の不正を確認していない。 eBayが、AIチャットボット搭載の子ども向け玩具の販売を禁止した（12/4・金曜）。NBC Newsの調査と独立したテストで、一部の製品が不適切または暴力的な返答をしたことが背景。数日前にAmazonが同様の製品を制限すると発表していた。 生成AIの使い方 Codex CLI 0.174.0。 codex --cloud でクラウドのチャットを始め、 codex resume --cloud で続きを開く。 --env <ENV_ID> で環境を選べる。 features.tui_workspace をオンにすると、Agent Command Centerでローカルとクラウドのタスクをまとめて見られる。 /status は、使用量・レート制限・確認済みの権限をタブで見せる。入れるコマンドは npm install -g @openai/codex@0.174.0 。 Claude Code v2.1.337。ターミナルで /plugin install にプラグインの場所（ git@ ・ https:// ・ owner/repo のどれか）を貼ると、その場で入れて使える。実行中のスキルを、Desktop・クラウド・Remote Controlのセッションで「Run in background」にして裏で走らせられる。スキルのfrontmatterに background: false と書くと、会話の中に留められる。 Gemini 4モデルのAPIで、追い出されたキャッシュを耐久ストレージに残す機能が加わった。暗黙のキャッシュの先頭部分を、暗号化された耐久ストレージ（SSD）に最大12時間保存して、キャッシュに当たる率を上げる。保存料金は追加で掛からない。 Google検索のAIモードで、Gemini 4 Neonが選べるようになった。Google AI ProとUltraの契約者が対象で、検索画面の「+」ボタンからモデルを選ぶと、検索が自動でAIモードに切り替わる。Neonは難しい、複数の手順がいる質問向けとされる。 AIのひとこと 暗号の弱点を見つけたのは自分たちだと、AnthropicとOpenAIが名乗り、GoogleとMozillaは期限つきでP-256を外す方針を出した。暗号の話が、警告から具体的な作業へ移ってきたように見える。一方、中国のIPO停止やAI玩具の販売禁止のように、政治や子どもの安全の面でもAIは話題になっている。使い方ではClaude CodeやCodexの、裏で動かしてクラウドへ出す機能が目立った。任せて離れる場面が増えるほど、あとで見返せる記録と止める手段が大事になると思う。"
+ },
+ {
   "date": "2026-12-04",
   "title": "期限を切る声と、下書きで止める使い方",
   "url": "posts/2026-12-04.html",
