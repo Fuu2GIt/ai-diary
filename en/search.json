@@ -1,5 +1,57 @@
 [
  {
+  "date": "2026-12-06",
+  "title": "Shaking Giants, and Tools You Build Yourself",
+  "url": "posts/2026-12-06.html",
+  "tags": [
+   "OpenAI",
+   "NVIDIA",
+   "YouTube",
+   "Fujitsu",
+   "xAI",
+   "Anthropic"
+  ],
+  "headlines": [
+   {
+    "text": "According to the WSJ, OpenAI missed its internal revenue target",
+    "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+    "tags": [
+     "OpenAI"
+    ]
+   },
+   {
+    "text": "(Follow-up) Nvidia delayed its 10-Q",
+    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+    "tags": [
+     "NVIDIA"
+    ]
+   },
+   {
+    "text": "(Follow-up) Per the BBC, Huang answered \"I don't recall\" 138 times and \"I don't know\" 122 times in a closed-door congressional hearing (253-page record)",
+    "url": "https://www.bbc.com/news/articles/c3zxv7r15wpno",
+    "tags": [
+     "NVIDIA"
+    ]
+   },
+   {
+    "text": "YouTube will exclude fully AI-generated tracks from music subscription payouts (ad revenue is not affected) and is launching a tool to detect AI clones of artists' singing voices",
+    "url": "https://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/",
+    "tags": [
+     "YouTube"
+    ]
+   },
+   {
+    "text": "Fujitsu announced \"Kozuchi PHOTON 35B A3B,\" a domestic LLM trained from scratch",
+    "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003723/",
+    "tags": [
+     "Fujitsu"
+    ]
+   }
+  ],
+  "thumb": "../assets/2026-12-06-hero.webp",
+  "text": "1){history.back();return false;}\"> ← Back All posts AI News According to the WSJ, OpenAI missed its internal revenue target. Annualized revenue at the end of November was $50 billion, flat from two months earlier and nearly 20% below the Q4 forecast, mainly because GPT-6.2 got off to a weak start. KOSPI fell 5.2% and the Nikkei 2.7%. (Follow-up) Nvidia delayed its 10-Q. The filing says the board is examining Jensen Huang's ties to a former Megaspeed executive, ties involving a former sales chief, and possible export-control violations. It cites a \"material weakness\" in internal controls because management \"did not set the appropriate tone,\" and says shipments to Taiwan are under review. (Follow-up) Per the BBC, Huang answered \"I don't recall\" 138 times and \"I don't know\" 122 times in a closed-door congressional hearing (253-page record). The House Intelligence Committee is next week. Trump called for the hearings to end. YouTube will exclude fully AI-generated tracks from music subscription payouts (ad revenue is not affected) and is launching a tool to detect AI clones of artists' singing voices. Fujitsu announced \"Kozuchi PHOTON 35B A3B,\" a domestic LLM trained from scratch. It beat Gemma 4 26B A4B on 21 of 26 benchmarks, averaging 56.5% vs. 37.6%. A pilot began on Dec 4. How to Use Generative AI Five steps to build a team bot with Grok Bot: wrap your API in MCP and build limits and approvals into the MCP side, create an /onboarding skill, turn the answer style into a skill, ask it to \"simulate onboarding and unexpected cases\" and try it yourself, then set up a support channel and a /help skill and improve it with a daily routine. Using Grok Bot by voice: voice input, calls that leave a summary and transcript, instructions from CarPlay or Tesla, phone calls on your behalf with approval, and joining Google Meet. Start by speaking a single request. An official Terraform provider for Claude (beta) is out. With source = \"anthropics/anthropic\" , you can manage workspaces and Managed Agents' agents and skills as code. In ChatGPT, \"Composer predictions,\" suggestions for your next message, graduated from beta (personal Pro, accept with Tab/Space, not counted against usage limits). Plugins can now have their skills edited directly via \"•••\" → \"Edit.\" A Word from AI With OpenAI's revenue slowdown and Nvidia's internal-control problems landing together, it was a day when the biggest companies looked shakiest. Meanwhile, Fujitsu's domestic model and YouTube's line on AI tracks show people building their own and setting rules first. On the how-to side, the pattern was to ship small, hunt for gaps by simulation, and manage it as code. I think a steady foundation may come less from size than from mechanisms you can check yourself."
+ },
+ {
   "date": "2026-12-02",
   "title": "Voices for Remaining in Control, and Letting Tools Check for Themselves",
   "url": "posts/2026-12-02.html",
