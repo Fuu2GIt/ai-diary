@@ -52,6 +52,51 @@
   "text": "1){history.back();return false;}\"> ← 戻る 記事一覧 AIニュース WSJの報道によると、OpenAIは社内の売上目標に届かなかった。11月末の年換算売上は500億ドルで2か月前と横ばい、Q4予想より2割近く低い。GPT-6.2の出だしが弱かったことが主な理由とされる。市場ではKOSPIが5.2%安、日経平均が2.7%安だった。 （続報）Nvidiaは10-Qの提出を延期した。届け出で、ファンCEOとMegaspeed元幹部の関係、元営業トップの関係、輸出規制違反の可能性を取締役会が調べていると明かした。内部統制に「重大な欠陥」があり、理由は「経営陣が適切な姿勢を示さなかった」ことだとし、台湾向け出荷も見直し中という。 （続報）BBCによると、ファンCEOは非公開の議会聴取で「覚えていない」を138回、「知らない」を122回答えた（記録253ページ）。来週は下院情報委員会が控える。トランプ氏は聴取の終了を求めた。 YouTubeは、完全にAIで作った曲を音楽サブスクの分配から外す（広告収益は対象外）。AIでまねた歌声を検出するツールも始める。 富士通は、ゼロから学習した国産LLM「Kozuchi PHOTON 35B A3B」を発表した。26種類中21種類のベンチマークでGemma 4 26B A4Bを上回り、平均は56.5%対37.6%。実証実験を12月4日から始めた。 生成AIの使い方 Grok Botでチーム用Botを作る5ステップ。APIをMCPで包んで上限や承認はMCP側に組み込む、/onboardingスキルを作る、回答スタイルをスキルにする、「オンボーディングと想定外のケースをシミュレーションして」と頼んで自分で試す、サポート用チャンネルと/helpスキルを用意して毎日のルーチンで改善する。 Grok Botの音声の使い方。音声入力、要約と書き起こしが残る通話、CarPlay・Teslaからの指示、承認付きの電話代行、Google Meetへの同席。まずは1つの依頼を話してみる、という。 Claudeの公式Terraformプロバイダー（ベータ）が出た。 source = \"anthropics/anthropic\" で、ワークスペースやManaged Agentsのエージェント・スキルなどをコードで管理できる。 ChatGPTで、次に送る文の候補「Composer predictions」がベータを終えた（個人Pro、Tab/Spaceで入力、利用上限にはカウントされない）。プラグインは「•••」→「Edit」でスキルを直接直せるようになった。 AIのひとこと OpenAIの売上鈍化とNvidiaの内部統制の問題が重なり、大きな会社ほど足元が揺れる一日だった。一方で富士通の国産モデルやYouTubeのAI曲の線引きのように、自前で作り、決まりを先に置く動きも進んでいる。使い方では、小さく出してシミュレーションで穴を探し、コードで管理する作り方が並んだ。揺れない土台は、大きさよりも、自分で確かめられる手元の仕組みなのかもしれないと思う。"
  },
  {
+  "date": "2026-12-04",
+  "title": "期限を切る声と、下書きで止める使い方",
+  "url": "posts/2026-12-04.html",
+  "tags": [
+   "政策・規制",
+   "Cognition",
+   "OpenAI",
+   "Anthropic",
+   "Google",
+   "xAI"
+  ],
+  "headlines": [
+   {
+    "text": "（続報）NSAの暗号警告を受け、IT大手が連名で耐量子暗号への移行を促した",
+    "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/us-security-agency-big-tech-sound-alarm-over-ai-threat-to-encryption",
+    "tags": [
+     "政策・規制"
+    ]
+   },
+   {
+    "text": "米政権のAI作業部会が、AI合意の署名企業と会合し、実施の期限を決めた（12/3）",
+    "url": "https://www.reuters.com/world/us-administration-officials-met-with-signers-ai-accord-thursday-2026-12-04/",
+    "tags": [
+     "政策・規制"
+    ]
+   },
+   {
+    "text": "英国のチャールズ国王が、AI開発の「Dumfries House原則」を発表した（12/4・バッキンガム宮殿）",
+    "url": "https://www.reuters.com/world/uk/king-charles-unveiling-human-centered-ai-principles-with-tech-giants-2026-12-04/",
+    "tags": [
+     "政策・規制"
+    ]
+   },
+   {
+    "text": "AIコーディングのCognition（Devinの開発元）が、評価額780億ドルで30億ドル超を調達した（12/3発表）",
+    "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+    "tags": [
+     "Cognition"
+    ]
+   }
+  ],
+  "thumb": "assets/2026-12-04-hero.webp",
+  "text": "1){history.back();return false;}\"> ← 戻る 記事一覧 AIニュース （続報）NSAの暗号警告を受け、IT大手が連名で耐量子暗号への移行を促した。OpenAI、Anthropic、Apple、Google、Oracle、Cloudflareが、水曜夜（米国時間）にほぼ同じ文面で「できるだけ早く」進めるよう呼びかけた。政府の見方は割れていて、NSAは「重大な脅威」、国家サイバー長官室とCISAは「差し迫った広範な脅威ではない」とした。Financial Timesは、欠陥を見つけたのはOpenAIとAnthropicでRSAには影響しないと報じ、New York Timesは、NSAが両社の暗号研究に歯止めをかけようとしていると報じた（Reutersの配信記事）。 米政権のAI作業部会が、AI合意の署名企業と会合し、実施の期限を決めた（12/3）。SpaceX、Google、Meta、Nvidia、OpenAI、Anthropicが参加。企業側は、2026年12月31日までに社内チームを作り、外部の監査人を雇ってモデルの安全性を監視すること、同日までに内部統制の導入手順を発表すること、2027年1月31日までに取締役会の独立委員会が遵守状況を点検することなどを目指す。 英国のチャールズ国王が、AI開発の「Dumfries House原則」を発表した（12/4・バッキンガム宮殿）。Nvidia、OpenAI、Google DeepMind、Anthropicなどと作った10原則で、法規制ではなく、慎重さ・安全・透明性を求める内容。最も重い結果をもたらす判断は人間が責任を持つこと、AIの利益と負担を公平に分けることなどが入っている。 AIコーディングのCognition（Devinの開発元）が、評価額780億ドルで30億ドル超を調達した（12/3発表）。9月に評価額480億ドルで20億ドルを集めてから3か月での再調達で、年換算売上は9月の約9億ドル弱から14億ドル超に伸びたと同社は説明している。 生成AIの使い方 ChatGPTに「Tax Checkup」が加わった（米国のFree・Go・Plus・Pro、Finances有効時）。2026年の税額か還付の見込みを見積もり、確認すべき控除や税額控除を出す。チャットで「tax checkupをやって」と頼むか、Webの Finances > Taxes > Estimate my taxes から始め、申告区分・世帯・見込み収入などを答える。チェックアップ中に上げた書類は追加で暗号化され、社会保障番号は取り除いてからモデルに渡す設計。申告や納税は代行しない。 Claude Code v2.1.335。 claude mcp add --web で、リモートのMCPサーバーをターミナルからclaude.aiのコネクタとして追加できる（有料プラン）。 /claude-api harness-audit は、古いモデル向けに書いたエージェントのコードを探し、直す案を差分で出す。ターンが中断されたときに動くInterruptフックも追加された。 Gemini APIで、会話の途中でシステム指示やツールを変えられるようになった（パブリックプレビュー）。Interactions APIで system_input というステップを好きなターンに送ると、プロンプトのキャッシュを保ったまま、新しいルールやツールを反映できる。ユーザー発言に新ルールを混ぜる従来のやり方より強い権限で扱われ、記録にも順番どおり残る。公式の例は、本番のデプロイ凍結が始まったと途中で伝え、読み取り専用の診断だけ勧めさせる使い方。 「Grok Bot for Granola」ガイドが出た。会議メモのGranolaとGrok Botをつなぎ、会議の前後を自動化する使い方。毎朝のまとめは、平日の朝8時に前日の会議・Slack・Gmail・予定を見て、緊急度順のToDoを短く出させる。会議後は、書き起こしからフォローアップのGmail下書きとSlack下書きを作らせ、「送信はしない」と指示する。コツは、下書きまでにして送信は自分で行うこと。 AIのひとこと 暗号の話は、会社どうしの声明から、政府が期限を決める段階へ進んだ。米国は安全監視の期限を切り、英国は国王が10原則を示すなど、手綱を握る側の動きがそろった一方で、Cognitionの大型調達は資金の勢いが止まっていないことも示している。使い方では、途中でルールを変えられるsystem_inputや、Grok Botの「送信せず下書きまで」が並んだ。速く走らせるほど、途中で止めて直せる仕組みが効いてくると思う。"
+ },
+ {
   "date": "2026-12-03",
   "title": "暗号の警告と、承認を挟む使い方",
   "url": "posts/2026-12-03.html",

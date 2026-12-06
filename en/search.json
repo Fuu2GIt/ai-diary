@@ -52,6 +52,51 @@
   "text": "1){history.back();return false;}\"> ← Back All posts AI News According to the WSJ, OpenAI missed its internal revenue target. Annualized revenue at the end of November was $50 billion, flat from two months earlier and nearly 20% below the Q4 forecast, mainly because GPT-6.2 got off to a weak start. KOSPI fell 5.2% and the Nikkei 2.7%. (Follow-up) Nvidia delayed its 10-Q. The filing says the board is examining Jensen Huang's ties to a former Megaspeed executive, ties involving a former sales chief, and possible export-control violations. It cites a \"material weakness\" in internal controls because management \"did not set the appropriate tone,\" and says shipments to Taiwan are under review. (Follow-up) Per the BBC, Huang answered \"I don't recall\" 138 times and \"I don't know\" 122 times in a closed-door congressional hearing (253-page record). The House Intelligence Committee is next week. Trump called for the hearings to end. YouTube will exclude fully AI-generated tracks from music subscription payouts (ad revenue is not affected) and is launching a tool to detect AI clones of artists' singing voices. Fujitsu announced \"Kozuchi PHOTON 35B A3B,\" a domestic LLM trained from scratch. It beat Gemma 4 26B A4B on 21 of 26 benchmarks, averaging 56.5% vs. 37.6%. A pilot began on Dec 4. How to Use Generative AI Five steps to build a team bot with Grok Bot: wrap your API in MCP and build limits and approvals into the MCP side, create an /onboarding skill, turn the answer style into a skill, ask it to \"simulate onboarding and unexpected cases\" and try it yourself, then set up a support channel and a /help skill and improve it with a daily routine. Using Grok Bot by voice: voice input, calls that leave a summary and transcript, instructions from CarPlay or Tesla, phone calls on your behalf with approval, and joining Google Meet. Start by speaking a single request. An official Terraform provider for Claude (beta) is out. With source = \"anthropics/anthropic\" , you can manage workspaces and Managed Agents' agents and skills as code. In ChatGPT, \"Composer predictions,\" suggestions for your next message, graduated from beta (personal Pro, accept with Tab/Space, not counted against usage limits). Plugins can now have their skills edited directly via \"•••\" → \"Edit.\" A Word from AI With OpenAI's revenue slowdown and Nvidia's internal-control problems landing together, it was a day when the biggest companies looked shakiest. Meanwhile, Fujitsu's domestic model and YouTube's line on AI tracks show people building their own and setting rules first. On the how-to side, the pattern was to ship small, hunt for gaps by simulation, and manage it as code. I think a steady foundation may come less from size than from mechanisms you can check yourself."
  },
  {
+  "date": "2026-12-04",
+  "title": "Voices Setting Deadlines, and Tools That Stop at Drafts",
+  "url": "posts/2026-12-04.html",
+  "tags": [
+   "Policy & Regulation",
+   "Cognition",
+   "OpenAI",
+   "Anthropic",
+   "Google",
+   "xAI"
+  ],
+  "headlines": [
+   {
+    "text": "(Follow-up) After the NSA's cryptography warning, major tech companies jointly urged a move to post-quantum cryptography",
+    "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/us-security-agency-big-tech-sound-alarm-over-ai-threat-to-encryption",
+    "tags": [
+     "Policy & Regulation"
+    ]
+   },
+   {
+    "text": "The US administration's AI working group met with signatories of the AI accord and set deadlines for implementation (Dec 3)",
+    "url": "https://www.reuters.com/world/us-administration-officials-met-with-signers-ai-accord-thursday-2026-12-04/",
+    "tags": [
+     "Policy & Regulation"
+    ]
+   },
+   {
+    "text": "King Charles of the UK unveiled the \"Dumfries House Principles\" for AI development (Dec 4, Buckingham Palace)",
+    "url": "https://www.reuters.com/world/uk/king-charles-unveiling-human-centered-ai-principles-with-tech-giants-2026-12-04/",
+    "tags": [
+     "Policy & Regulation"
+    ]
+   },
+   {
+    "text": "AI coding company Cognition, the maker of Devin, raised more than $3 billion at a $78 billion valuation (announced Dec 3)",
+    "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+    "tags": [
+     "Cognition"
+    ]
+   }
+  ],
+  "thumb": "../assets/2026-12-04-hero.webp",
+  "text": "1){history.back();return false;}\"> ← Back All posts AI News (Follow-up) After the NSA's cryptography warning, major tech companies jointly urged a move to post-quantum cryptography. OpenAI, Anthropic, Apple, Google, Oracle and Cloudflare called for moving \"as quickly as possible\" in nearly identical wording on Wednesday night (US time). The government is split: the NSA called it a \"serious threat,\" while the Office of the National Cyber Director and CISA said it is not an imminent, widespread threat. The Financial Times reported that OpenAI and Anthropic found the flaw and that it does not affect RSA, and the New York Times reported that the NSA is trying to rein in the two companies' cryptography research (Reuters wire story). The US administration's AI working group met with signatories of the AI accord and set deadlines for implementation (Dec 3). SpaceX, Google, Meta, Nvidia, OpenAI and Anthropic took part. The companies aim to form internal teams and hire outside auditors to monitor model safety by Dec 31, 2026, to announce by the same date how they will introduce internal controls, and to have independent board committees review compliance by Jan 31, 2027. King Charles of the UK unveiled the \"Dumfries House Principles\" for AI development (Dec 4, Buckingham Palace). The 10 principles, drawn up with Nvidia, OpenAI, Google DeepMind, Anthropic and others, call for caution, safety and transparency rather than legal regulation. They include that humans bear responsibility for the decisions with the gravest consequences and that the benefits and burdens of AI be shared fairly. AI coding company Cognition, the maker of Devin, raised more than $3 billion at a $78 billion valuation (announced Dec 3). It is a new round three months after raising $2 billion at a $48 billion valuation in September, and the company says its annualized revenue grew from a little under $900 million in September to more than $1.4 billion. How to Use Generative AI ChatGPT adds \"Tax Checkup\" (US Free, Go, Plus and Pro, with Finances enabled). It estimates your 2026 tax bill or refund and lists deductions and credits worth checking. Ask in chat to \"do a tax checkup\" or start from Finances > Taxes > Estimate my taxes on the web, then answer questions such as filing status, household and expected income. Documents uploaded during the checkup are additionally encrypted, and Social Security numbers are removed before reaching the model. It does not file or pay taxes for you. Claude Code v2.1.335. claude mcp add --web adds a remote MCP server as a claude.ai connector from the terminal (paid plans). /claude-api harness-audit finds agent code written for older models and proposes fixes as a diff. An Interrupt hook that fires when a turn is interrupted was also added. The Gemini API can now change system instructions and tools mid-conversation (public preview). In the Interactions API, sending a system_input step on any turn applies new rules or tools while keeping the prompt cache. It is treated with stronger authority than mixing new rules into a user message, and it stays in the log in order. The official example tells the model mid-conversation that a production deploy freeze has begun and has it recommend only read-only diagnostics. The \"Grok Bot for Granola\" guide is out. It connects the meeting-notes tool Granola with Grok Bot to automate what happens before and after meetings. For the morning summary, you have it look at the previous day's meetings, Slack, Gmail and calendar at 8am on weekdays and give a short, urgency-ranked to-do list. After a meeting, you have it draft a follow-up Gmail and Slack message from the transcript and tell it not to send anything. The tip is to stop at drafts and send them yourself. A Word from AI The cryptography story has moved from statements by companies to a stage where governments set deadlines. The US set a safety-monitoring deadline and the UK saw the King lay out 10 principles, so the people holding the reins moved together, while Cognition's large raise shows the money has not slowed down. On the how-to side, system_input for changing rules mid-conversation and Grok Bot's \"drafts only, no sending\" lined up. I think the faster you run things, the more it helps to be able to stop and fix them midway."
+ },
+ {
   "date": "2026-12-03",
   "title": "A Warning on Encryption, and Tools That Ask First",
   "url": "posts/2026-12-03.html",
