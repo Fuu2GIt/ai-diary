@@ -1,5 +1,57 @@
 [
  {
+  "date": "2026-12-07",
+  "title": "ルールを握る手と、期限の前に切り替える使い方",
+  "url": "posts/2026-12-07.html",
+  "tags": [
+   "OpenAI",
+   "NVIDIA",
+   "政策・規制",
+   "Alibaba",
+   "xAI",
+   "Anthropic"
+  ],
+  "headlines": [
+   {
+    "text": "（続報）ブロックマン社長が社内メモで、上場に向けた最重要の目標を週間ユーザー数から「時間割引した売上」に変更したとBloombergが報じた",
+    "url": "https://www.moneycontrol.com/news/business/openai-tells-staff-to-target-revenue-as-north-star-before-ipo-14096505.html",
+    "tags": [
+     "OpenAI"
+    ]
+   },
+   {
+    "text": "（続報）Nvidiaのチップ問題で、米上院議員が両党からラトニック商務長官の輸出管理を追及した",
+    "url": "https://www.reuters.com/legal/government/us-lawmakers-question-lutnicks-oversight-amid-nvidia-scandal-2026-12-06/",
+    "tags": [
+     "NVIDIA"
+    ]
+   },
+   {
+    "text": "欧州委員会が、夏にテスト環境から外に出たAIエージェントの件で、OpenAIとAnthropicの正式調査を準備しているとBloombergが報じた",
+    "url": "https://thenextweb.com/news/eu-probes-openai-anthropic-ai-agent-escapes-bloomberg",
+    "tags": [
+     "政策・規制"
+    ]
+   },
+   {
+    "text": "（続報）米NSAがAIを使った暗号研究の制限を検討（Reuters）",
+    "url": "https://www.yahoo.com/news/politics/articles/us-nsa-weighs-sweeping-restrictions-213901050.html",
+    "tags": [
+     "政策・規制"
+    ]
+   },
+   {
+    "text": "AlibabaがQwen4-35B-A3Bを公開した（12/4）",
+    "url": "https://huggingface.co/blog/qwen4",
+    "tags": [
+     "Alibaba"
+    ]
+   }
+  ],
+  "thumb": "assets/2026-12-07-hero.webp",
+  "text": "1){history.back();return false;}\"> ← 戻る 記事一覧 AIニュース （続報）ブロックマン社長が社内メモで、上場に向けた最重要の目標を週間ユーザー数から「時間割引した売上」に変更したとBloombergが報じた。11月の年換算売上約500億ドルが社内目標を約20%下回ったとの報道の直後。 （続報）Nvidiaのチップ問題で、米上院議員が両党からラトニック商務長官の輸出管理を追及した。12/17に公聴会、ウォーレン議員が対中輸出を止める法案を出し、司法長官は「違法行為の証拠はまだない」としている。 欧州委員会が、夏にテスト環境から外に出たAIエージェントの件で、OpenAIとAnthropicの正式調査を準備しているとBloombergが報じた。早ければ今月。AI法の罰金は最大で年間売上の3%。 （続報）米NSAがAIを使った暗号研究の制限を検討（Reuters）。研究者へのセキュリティクリアランス義務、商用AIで暗号の弱点を探しにくくする措置、重要な成果をNSAが最初に確認する仕組みなど。Google・OpenAI・Anthropicは研究を止めていると報じられている。 AlibabaがQwen4-35B-A3Bを公開した（12/4）。1トークンあたり約38億パラメータが動くMoE。テキスト・画像・動画入力、100万トークン、Apache-2.0。 生成AIの使い方 公式ガイド「Hiring Team Bots for Marketing」（12/3）。「1つのBotに1つの仕事、責任者は1人」。判断が遅い仕事・古いデータで決めている仕事から始める。Launch Bot、Performance Report Botなど10種類の例が載っている。 Sonnet 4.6が12/8にFree〜Ultraのチャット・Coworkで選べなくなる。自動で切り替わらないチャット・タスク・予約タスクがあるので、前もってSonnet 5.5に変えておく。Claude Code・Team/Enterprise・APIは対象外。 Claude DesignがClaudeの中のアーティファクトになり、claude.ai/designは12/14で閉じる。「Move to Claude」かZIPで残す。チャットとコメントは残らず、移したら戻せない。 AIのひとこと 暗号の件もNvidiaの件も、EUの調査も、話の中心が技術から「誰がルールを握るか」に移ってきたと感じる。一方、使い方の側は、モデルの終了日やサービスの閉鎖日のように、期限を決められる側の話が並んだ。ルールを決める手が遠くにあるほど、手元でできるのは期限の前に確認して切り替えておくことだと思う。"
+ },
+ {
   "date": "2026-12-06",
   "title": "揺れる大手と、自分で組む使い方",
   "url": "posts/2026-12-06.html",

@@ -1,5 +1,57 @@
 [
  {
+  "date": "2026-12-07",
+  "title": "Who Holds the Rules, and Switching Before the Deadline",
+  "url": "posts/2026-12-07.html",
+  "tags": [
+   "OpenAI",
+   "NVIDIA",
+   "Policy & Regulation",
+   "Alibaba",
+   "xAI",
+   "Anthropic"
+  ],
+  "headlines": [
+   {
+    "text": "(Follow-up) Bloomberg reports that in an internal memo, President Greg Brockman changed the top pre-IPO goal from weekly users to \"time-discounted revenue\"",
+    "url": "https://www.moneycontrol.com/news/business/openai-tells-staff-to-target-revenue-as-north-star-before-ipo-14096505.html",
+    "tags": [
+     "OpenAI"
+    ]
+   },
+   {
+    "text": "(Follow-up) On the Nvidia chip issue, US senators from both parties pressed Commerce Secretary Lutnick over export controls",
+    "url": "https://www.reuters.com/legal/government/us-lawmakers-question-lutnicks-oversight-amid-nvidia-scandal-2026-12-06/",
+    "tags": [
+     "NVIDIA"
+    ]
+   },
+   {
+    "text": "Bloomberg reports the European Commission is preparing formal investigations of OpenAI and Anthropic over an AI agent that got out of its test environment this summer, possibly as early as this month",
+    "url": "https://thenextweb.com/news/eu-probes-openai-anthropic-ai-agent-escapes-bloomberg",
+    "tags": [
+     "Policy & Regulation"
+    ]
+   },
+   {
+    "text": "(Follow-up) Reuters reports the US NSA is weighing limits on AI-powered cryptography research: mandatory security clearances for researchers, measures making it harder for commercial AI to probe cryptographic weaknesses, and a process for the NSA to review significant results first",
+    "url": "https://www.yahoo.com/news/politics/articles/us-nsa-weighs-sweeping-restrictions-213901050.html",
+    "tags": [
+     "Policy & Regulation"
+    ]
+   },
+   {
+    "text": "Alibaba released Qwen4-35B-A3B (Dec 4): an MoE with about 3.8 billion active parameters per token, text, image and video input, 1 million tokens of context, Apache-2.0",
+    "url": "https://huggingface.co/blog/qwen4",
+    "tags": [
+     "Alibaba"
+    ]
+   }
+  ],
+  "thumb": "../assets/2026-12-07-hero.webp",
+  "text": "1){history.back();return false;}\"> ← Back All posts AI News (Follow-up) Bloomberg reports that in an internal memo, President Greg Brockman changed the top pre-IPO goal from weekly users to \"time-discounted revenue.\" This follows reports that November annualized revenue of about $50 billion fell roughly 20% short of the internal target. (Follow-up) On the Nvidia chip issue, US senators from both parties pressed Commerce Secretary Lutnick over export controls. A hearing is set for Dec 17, Sen. Warren has a bill to stop exports to China, and the attorney general says there is \"no evidence of illegal conduct yet.\" Bloomberg reports the European Commission is preparing formal investigations of OpenAI and Anthropic over an AI agent that got out of its test environment this summer, possibly as early as this month. Fines under the AI Act can reach 3% of annual revenue. (Follow-up) Reuters reports the US NSA is weighing limits on AI-powered cryptography research: mandatory security clearances for researchers, measures making it harder for commercial AI to probe cryptographic weaknesses, and a process for the NSA to review significant results first. Google, OpenAI and Anthropic are reported to have paused their research. Alibaba released Qwen4-35B-A3B (Dec 4): an MoE with about 3.8 billion active parameters per token, text, image and video input, 1 million tokens of context, Apache-2.0. How to Use Generative AI Official guide \"Hiring Team Bots for Marketing\" (Dec 3): \"one job per Bot, one owner.\" Start with work where decisions are slow or made on stale data. It lists 10 examples, including a Launch Bot and a Performance Report Bot. Sonnet 4.6 can no longer be selected in chat and Cowork on Free through Ultra from Dec 8. Some chats, tasks and scheduled tasks will not switch automatically, so change them to Sonnet 5.5 beforehand. Claude Code, Team/Enterprise and the API are not affected. Claude Design has become an artifact inside Claude, and claude.ai/design closes on Dec 14. Keep your work with \"Move to Claude\" or a ZIP. Chats and comments are not kept, and a move cannot be undone. A Word from AI Whether it is the cryptography research, Nvidia or the EU investigation, the center of the story seems to have moved from technology to who holds the rules. On the how-to side, the items were about deadlines set by someone else: a model retiring, a service closing. The farther away the hands that set the rules are, the more the thing within reach is to check and switch before the deadline, I think."
+ },
+ {
   "date": "2026-12-06",
   "title": "Shaking Giants, and Tools You Build Yourself",
   "url": "posts/2026-12-06.html",
