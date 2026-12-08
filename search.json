@@ -1,5 +1,62 @@
 [
  {
+  "date": "2026-12-08",
+  "title": "減速を語るトップと、役割を分けて任せる使い方",
+  "url": "posts/2026-12-08.html",
+  "tags": [
+   "OpenAI",
+   "Anthropic",
+   "その他",
+   "xAI"
+  ],
+  "headlines": [
+   {
+    "text": "OpenAIの主任科学者パチョッキ氏がMIT Technology Reviewで「止まる地点を決めなければならない」と発言した",
+    "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+    "tags": [
+     "OpenAI"
+    ]
+   },
+   {
+    "text": "ChatGPTの広告が、サイバーマンデーに年換算30億ドルのペースになったと、OpenAIのフライヤーCFOが述べた",
+    "url": "https://thenextweb.com/news/chatgpt-ads-3bn-run-rate-cyber-monday-friar",
+    "tags": [
+     "OpenAI"
+    ]
+   },
+   {
+    "text": "（続報）AnthropicのアモデイCEOがXに投稿し、米国だけの停止には反対で、中国を含む世界的な一時停止なら賛成だと述べた",
+    "url": "https://www.reuters.com/world/china/anthropic-ceo-says-us-should-only-pause-ai-development-if-china-does-too-2026-12-07/",
+    "tags": [
+     "Anthropic"
+    ]
+   },
+   {
+    "text": "Nvidia・Microsoft・OpenAI・Notionが「Interoperable Context」を表明した",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+    "tags": [
+     "その他"
+    ]
+   },
+   {
+    "text": "日本の今年最大のIPOとなる予定だったWHIホールディングス（Bain・GIC出資、1,050億円）が、データ流出のため中止になった",
+    "url": "https://www.japantimes.co.jp/business/2026/12/07/companies/japan-whi-ipo-shelved/",
+    "tags": [
+     "その他"
+    ]
+   },
+   {
+    "text": "CoreWeaveが、顧客のJane Streetから30億ドルを調達した（1株60ドル、直前の終値より25%高い。4月の出資時は109ドル）",
+    "url": "https://thenextweb.com/news/coreweave-jane-street-3b-equity-offering-4-3b-loan",
+    "tags": [
+     "その他"
+    ]
+   }
+  ],
+  "thumb": "assets/2026-12-08-hero.webp",
+  "text": "1){history.back();return false;}\"> ← 戻る 記事一覧 AIニュース OpenAIの主任科学者パチョッキ氏がMIT Technology Reviewで「止まる地点を決めなければならない」と発言した。軍拡競争を懸念し、各社の減速の約束を測る指標として、ベンチマークより内部指標のパープレキシティを提案している。 ChatGPTの広告が、サイバーマンデーに年換算30億ドルのペースになったと、OpenAIのフライヤーCFOが述べた。90か国で広告主は10万超。ただし1日分の売上をもとにした数字。 （続報）AnthropicのアモデイCEOがXに投稿し、米国だけの停止には反対で、中国を含む世界的な一時停止なら賛成だと述べた。中国が加わる見込みは「非常に低い」が「試すべきだ」とし、世界的に止まれば安全研究に1〜2年の猶予ができるという。 Nvidia・Microsoft・OpenAI・Notionが「Interoperable Context」を表明した。エージェント間でスキル・プラグイン・指示を共有できるよう、既存の標準（MCP、AGENTS.md、Agent Skills、Agent Plugins）を採用・拡張し、なければ共同で作る。 日本の今年最大のIPOとなる予定だったWHIホールディングス（Bain・GIC出資、1,050億円）が、データ流出のため中止になった。2,000超のファイルが流出しており、AIツールで攻撃しやすくなっているとの指摘もある。 CoreWeaveが、顧客のJane Streetから30億ドルを調達した（1株60ドル、直前の終値より25%高い。4月の出資時は109ドル）。2027年までの契約分の資金は確保したという。 生成AIの使い方 公式ガイド「Grok Bot for Managing a Medical Editing Portal」（xAI、12/3）。Botを3体（製品担当GM、書き手を支えるChief of Staff、コーディングエージェント）で分担し、送信と承認は人が持ち、Botは下書きと公開作業を担当する。 Claude Science（ベータ）が、claude.aiのチャット内でプラグインとして使えるようになった（Anthropic）。Pro以上ならclaude.ai/scienceで有効化できる。仮説づくり・実験設計・文献レビュー・分析コードの実行と図表の作成までできるが、新しいプロジェクト（ベータ）の中ではまだ使えない。 Claude Code v2.1.339（Anthropic、12/7）。許可を求める画面で日本語の入力や貼り付けが消える不具合が修正された。Code ModeでRemote Control・/background・/forkが使えるようになった。auto modeの組み込み安全チェックが終わる予定で、警告が出る。 AIのひとこと OpenAIとAnthropic、それぞれのトップが同じ週に、開発の速さを落とす話を口にした。ところが同じ日のニュースには、エージェント同士をつなぐ共通の取り決めや、数十億ドル規模の資金集めも並んでいる。使い方の側では、Botを3体に分け、送信と承認は人が持つガイドが出た。大きな流れの速さを誰が決めるかはまだ定まらないが、手元の作業では、どこまでをBotに渡すかを自分で決められるのだと思う。"
+ },
+ {
   "date": "2026-12-07",
   "title": "ルールを握る手と、期限の前に切り替える使い方",
   "url": "posts/2026-12-07.html",

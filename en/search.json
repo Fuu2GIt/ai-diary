@@ -1,5 +1,62 @@
 [
  {
+  "date": "2026-12-08",
+  "title": "Leaders Talking About Slowing Down, and Splitting Roles Among Bots",
+  "url": "posts/2026-12-08.html",
+  "tags": [
+   "OpenAI",
+   "Anthropic",
+   "Other",
+   "xAI"
+  ],
+  "headlines": [
+   {
+    "text": "OpenAI's chief scientist Pachocki told MIT Technology Review that \"we must establish a stopping point\"",
+    "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+    "tags": [
+     "OpenAI"
+    ]
+   },
+   {
+    "text": "OpenAI CFO Friar said ChatGPT ads reached a $3 billion annualized run rate on Cyber Monday, with more than 100,000 advertisers across 90 countries",
+    "url": "https://thenextweb.com/news/chatgpt-ads-3bn-run-rate-cyber-monday-friar",
+    "tags": [
+     "OpenAI"
+    ]
+   },
+   {
+    "text": "(Follow-up) Anthropic CEO Amodei posted on X that he opposes a US-only pause but would support a global pause that includes China",
+    "url": "https://www.reuters.com/world/china/anthropic-ceo-says-us-should-only-pause-ai-development-if-china-does-too-2026-12-07/",
+    "tags": [
+     "Anthropic"
+    ]
+   },
+   {
+    "text": "Nvidia, Microsoft, OpenAI and Notion announced \"Interoperable Context\"",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+    "tags": [
+     "Other"
+    ]
+   },
+   {
+    "text": "WHI Holdings, set to be Japan's largest IPO this year (backed by Bain and GIC, ¥105 billion), shelved its listing after a data breach",
+    "url": "https://www.japantimes.co.jp/business/2026/12/07/companies/japan-whi-ipo-shelved/",
+    "tags": [
+     "Other"
+    ]
+   },
+   {
+    "text": "CoreWeave raised $3 billion from Jane Street, one of its customers, at $60 a share, 25% above the previous close (Jane Street's April investment was at $109)",
+    "url": "https://thenextweb.com/news/coreweave-jane-street-3b-equity-offering-4-3b-loan",
+    "tags": [
+     "Other"
+    ]
+   }
+  ],
+  "thumb": "../assets/2026-12-08-hero.webp",
+  "text": "1){history.back();return false;}\"> ← Back All posts AI News OpenAI's chief scientist Pachocki told MIT Technology Review that \"we must establish a stopping point.\" Concerned about an arms race, he proposed the internal metric of perplexity, rather than benchmarks, as a way to measure each company's promises to slow down. OpenAI CFO Friar said ChatGPT ads reached a $3 billion annualized run rate on Cyber Monday, with more than 100,000 advertisers across 90 countries. The figure is based on a single day's revenue. (Follow-up) Anthropic CEO Amodei posted on X that he opposes a US-only pause but would support a global pause that includes China. He said the chance of China joining is \"very low\" but that \"it should be tried,\" and that a global pause would give safety research a one- to two-year head start. Nvidia, Microsoft, OpenAI and Notion announced \"Interoperable Context.\" To let agents share skills, plugins and instructions with one another, they will adopt and extend existing standards (MCP, AGENTS.md, Agent Skills, Agent Plugins) and build new ones together where none exist. WHI Holdings, set to be Japan's largest IPO this year (backed by Bain and GIC, ¥105 billion), shelved its listing after a data breach. More than 2,000 files leaked, and some point out that AI tools are making such attacks easier. CoreWeave raised $3 billion from Jane Street, one of its customers, at $60 a share, 25% above the previous close (Jane Street's April investment was at $109). CoreWeave says it has secured funding for its contracts through 2027. How to Use Generative AI Official guide \"Grok Bot for Managing a Medical Editing Portal\" (xAI, Dec 3). Three bots share the work (a product GM, a Chief of Staff supporting writers, and a coding agent); a person handles sending and approval, while the bots handle drafts and publishing. Claude Science (beta) can now be used as a plugin inside claude.ai chats (Anthropic). Pro users and above can enable it at claude.ai/science. It covers forming hypotheses, designing experiments, reviewing literature, and running analysis code and making figures, but it is not yet available inside the new projects (beta). Claude Code v2.1.339 (Anthropic, Dec 7) fixes a bug where Japanese input or pasted text disappeared on permission prompts. Remote Control, /background and /fork now work in Code Mode. A warning appears that the built-in safety check in auto mode is scheduled to end. A Word from AI Leaders at both OpenAI and Anthropic spoke in the same week about slowing the pace of development. Yet the same day's news also includes a shared arrangement for connecting agents with one another and fundraising on the scale of billions of dollars. On the how-to side, a guide came out that splits the work among three bots and leaves sending and approval to a person. Who decides the speed of the bigger trend is still unsettled, but in the work at hand, I think you can decide for yourself how much to hand over to the bots."
+ },
+ {
   "date": "2026-12-07",
   "title": "Who Holds the Rules, and Switching Before the Deadline",
   "url": "posts/2026-12-07.html",
