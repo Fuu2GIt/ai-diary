@@ -1,5 +1,64 @@
 [
  {
+  "date": "2026-12-09",
+  "title": "Makers Asking for Limits, and Calling AI into Everyday Places",
+  "url": "posts/2026-12-09.html",
+  "tags": [
+   "Anthropic",
+   "Google",
+   "Meta",
+   "Policy & Regulation",
+   "Microsoft",
+   "OpenAI"
+  ],
+  "headlines": [
+   {
+    "text": "(Follow-up) Anthropic has banned the development of new methods for breaking cryptography in its usage policy",
+    "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+    "tags": [
+     "Anthropic"
+    ]
+   },
+   {
+    "text": "Google released its image model Nano Banana 3",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "tags": [
+     "Google"
+    ]
+   },
+   {
+    "text": "Parents in eight US states have sued Google to have Gemini removed from products used in schools",
+    "url": "https://www.latimes.com/world-nation/story/2026-12-08/parents-sue-google-ai-in-schools-lausd",
+    "tags": [
+     "Google"
+    ]
+   },
+   {
+    "text": "Meta released its lightweight model Muse Ember 1.1",
+    "url": "https://www.theverge.com/tech/1051965/meta-is-launching-a-new-version-of-its-efficient-ai-model",
+    "tags": [
+     "Meta"
+    ]
+   },
+   {
+    "text": "The UK government has opened a seven-week consultation on a proposal to extend the Online Safety Act to standalone AI chatbots",
+    "url": "https://www.gov.uk/government/news/government-seeks-views-to-help-plug-gaps-in-laws-for-ai-chatbots-and-protect-people-from-illegal-content",
+    "tags": [
+     "Policy & Regulation"
+    ]
+   },
+   {
+    "text": "Microsoft President Brad Smith warned that \"humanity has lost control of AI\" and put forward a legally binding five-point proposal: legal limits on dangerous capabilities, government evaluation of frontier models, KYC requirements for cloud providers, the ability to respond to incidents, and international cooperation",
+    "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+    "tags": [
+     "Microsoft"
+    ]
+   }
+  ],
+  "thumb": "../assets/2026-12-09-hero.webp",
+  "text": "1){history.back();return false;}\"> ← Back All posts AI News (Follow-up) Anthropic has banned the development of new methods for breaking cryptography in its usage policy. Post-quantum cryptography is covered as well. Fewer than 0.006% of Opus sessions are expected to be affected, and embedding cryptography or fixing bugs is still allowed. Google released its image model Nano Banana 3. It supports selecting and editing individual objects, separating layers, and making backgrounds transparent. Parents in eight US states have sued Google to have Gemini removed from products used in schools. LAUSD has also turned off Gemini features. Meta released its lightweight model Muse Ember 1.1. The cost per task is about half, according to Meta. The UK government has opened a seven-week consultation on a proposal to extend the Online Safety Act to standalone AI chatbots. Microsoft President Brad Smith warned that \"humanity has lost control of AI\" and put forward a legally binding five-point proposal: legal limits on dangerous capabilities, government evaluation of frontier models, KYC requirements for cloud providers, the ability to respond to incidents, and international cooperation. CEO Nadella also posted that \"AI safety can't wait.\" How to Use Generative AI Claude Tag in Slack is now generally available (Team and Enterprise). When you mention @Claude in a channel thread, Claude puts up a checklist, works through it, and returns the result to the thread. It also supports read-only access to GitHub. ChatGPT's dot can now have its own email address (dotmail). If you ask it to do work by forwarding an email, CCing it, or emailing it, dot replies from its own address. No inbox integration is needed, and you can get started by asking it to \"set up an email address.\" It is available on Pro and Business, and is coming to Plus soon. Gemini has added Nano Banana 3 and new image features. You can create a custom style from reference images, colors, or fonts, and call it with @stylename to get the same look every time. You can generate up to 4 images at once (10 on Pro and Ultra) to compare them, and in the editor you can select and edit objects one by one or make the background transparent. A Word from AI Microsoft, a company that builds AI, warned that \"humanity has lost control of AI\" and put forward a legally binding proposal on its own initiative. Anthropic banned the development of methods for breaking cryptography through its usage policy, and the UK has begun asking how the law should be extended to chatbots. Meanwhile, on the how-to side, features have lined up that call AI into places people already use, such as Slack threads and a dedicated email address. I find it striking that calls for limits and a move into everyday places are appearing side by side on the same day."
+ },
+ {
   "date": "2026-12-08",
   "title": "Leaders Talking About Slowing Down, and Splitting Roles Among Bots",
   "url": "posts/2026-12-08.html",

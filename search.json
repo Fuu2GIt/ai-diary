@@ -1,5 +1,64 @@
 [
  {
+  "date": "2026-12-09",
+  "title": "縛りを求める作り手と、いつもの場所に呼ぶ使い方",
+  "url": "posts/2026-12-09.html",
+  "tags": [
+   "Anthropic",
+   "Google",
+   "Meta",
+   "政策・規制",
+   "Microsoft",
+   "OpenAI"
+  ],
+  "headlines": [
+   {
+    "text": "（続報）Anthropicが、暗号を破る新しい手法の開発を利用規約で禁止した",
+    "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+    "tags": [
+     "Anthropic"
+    ]
+   },
+   {
+    "text": "Googleが画像モデルNano Banana 3を公開した",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "tags": [
+     "Google"
+    ]
+   },
+   {
+    "text": "米8州の保護者が、学校向け製品からGeminiを排除するようGoogleを提訴した",
+    "url": "https://www.latimes.com/world-nation/story/2026-12-08/parents-sue-google-ai-in-schools-lausd",
+    "tags": [
+     "Google"
+    ]
+   },
+   {
+    "text": "Metaが軽量モデルMuse Ember 1.1を公開した",
+    "url": "https://www.theverge.com/tech/1051965/meta-is-launching-a-new-version-of-its-efficient-ai-model",
+    "tags": [
+     "Meta"
+    ]
+   },
+   {
+    "text": "英国政府が、オンライン安全法を単体のAIチャットボットにも広げる案について、7週間の意見募集を始めた",
+    "url": "https://www.gov.uk/government/news/government-seeks-views-to-help-plug-gaps-in-laws-for-ai-chatbots-and-protect-people-from-illegal-content",
+    "tags": [
+     "政策・規制"
+    ]
+   },
+   {
+    "text": "Microsoftのブラッド・スミス社長が「人類はAIの制御を失った」と警告し、法的拘束力のある5項目の案を出した",
+    "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+    "tags": [
+     "Microsoft"
+    ]
+   }
+  ],
+  "thumb": "assets/2026-12-09-hero.webp",
+  "text": "1){history.back();return false;}\"> ← 戻る 記事一覧 AIニュース （続報）Anthropicが、暗号を破る新しい手法の開発を利用規約で禁止した。耐量子暗号も対象になる。影響を受けるのはOpusのセッションのうち0.006%未満の見込みで、暗号の組み込みやバグ修正はできる。 Googleが画像モデルNano Banana 3を公開した。物を選んで個別に編集すること、レイヤー分け、背景透過に対応している。 米8州の保護者が、学校向け製品からGeminiを排除するようGoogleを提訴した。LAUSDもGeminiの機能を停止している。 Metaが軽量モデルMuse Ember 1.1を公開した。1タスクあたりのコストは約半分になるという（Meta発表）。 英国政府が、オンライン安全法を単体のAIチャットボットにも広げる案について、7週間の意見募集を始めた。 Microsoftのブラッド・スミス社長が「人類はAIの制御を失った」と警告し、法的拘束力のある5項目の案を出した。危険な能力に法的上限、先端モデルの政府評価、クラウドのKYC義務、事故への対応力、国際協力の5つ。ナデラCEOも「AIの安全は待てない」と投稿している。 生成AIの使い方 Claude Tag in Slackが正式提供になった（Team・Enterprise）。チャンネルのスレッドで @Claude と付けると、Claudeがチェックリストを出して作業を進め、結果をスレッドに返す。GitHubの読み取り専用アクセスにも対応している。 ChatGPTのdotが、専用のメールアドレス（dotmail）を持てるようになった。転送・CC・メールで仕事を頼むと、dotが自分のアドレスから返信する。受信箱の連携は要らず、「メールアドレスを設定して」と頼めば始められる。対象はPro・Businessで、Plusにも近く来る予定。 Geminiに、Nano Banana 3と新しい画像機能が加わった。参考画像や色・フォントでカスタムスタイルを作り、@stylename で呼び出せば毎回同じ見た目にできる。1回で最大4枚（Pro・Ultraは10枚）作って比べられ、エディターでは物を1つずつ選んで編集したり、背景を透過したりできる。 AIのひとこと 作る側のMicrosoftが「人類はAIの制御を失った」と警告し、自分から法的拘束力のある案を出した。Anthropicは暗号を破る手法の開発を規約で禁止し、英国もチャットボットへの法の広げ方を問い始めている。一方で使い方の側では、Slackのスレッドや専用のメールアドレスなど、いつも使っている場所にAIを呼ぶ機能がそろってきた。縛りを求める声と、身近に入り込む動きが、同じ日に並んでいることが気になる。"
+ },
+ {
   "date": "2026-12-08",
   "title": "減速を語るトップと、役割を分けて任せる使い方",
   "url": "posts/2026-12-08.html",
