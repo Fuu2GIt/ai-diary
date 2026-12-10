@@ -1,5 +1,57 @@
 [
  {
+  "date": "2026-12-10",
+  "title": "Agents That Keep Running in the Cloud, and Ways to Watch Less",
+  "url": "posts/2026-12-10.html",
+  "tags": [
+   "OpenAI",
+   "xAI",
+   "Google",
+   "Policy & Regulation",
+   "Other",
+   "Anthropic"
+  ],
+  "headlines": [
+   {
+    "text": "OpenAI, together with Moonshot, has introduced interventions in ChatGPT for conversations that could lead to violence",
+    "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+    "tags": [
+     "OpenAI"
+    ]
+   },
+   {
+    "text": "The New York Times has sued SpaceX in a federal court in San Francisco, alleging that its articles were used without permission to train and operate Grok",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+    "tags": [
+     "xAI"
+    ]
+   },
+   {
+    "text": "Google has launched Gemini agent for enterprises worldwide",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+    "tags": [
+     "Google"
+    ]
+   },
+   {
+    "text": "President Trump met with Vice President Vance, JPMorgan's Dimon, Goldman Sachs' Solomon, Southern Co's Womack, and others about the risk of AI-powered cyberattacks",
+    "url": "https://www.investing.com/news/stock-market-news/trump-meets-with-ai-advisers-corporate-executives-about-aipowered-hacks-5077737",
+    "tags": [
+     "Policy & Regulation"
+    ]
+   },
+   {
+    "text": "AI search startup Exa Labs raised $500 million in a Series D at a $7 billion valuation, up from $2.2 billion seven months ago (led by Menlo Ventures)",
+    "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+    "tags": [
+     "Other"
+    ]
+   }
+  ],
+  "thumb": "../assets/2026-12-10-hero.webp",
+  "text": "1){history.back();return false;}\"> ← Back All posts AI News OpenAI, together with Moonshot, has introduced interventions in ChatGPT for conversations that could lead to violence. There are stages: a warning in the chat, ending the conversation, and a temporary account suspension. The New York Times has sued SpaceX in a federal court in San Francisco, alleging that its articles were used without permission to train and operate Grok. The complaint includes examples where the output reproduced the articles as they were. Google has launched Gemini agent for enterprises worldwide. It is tuned for Gemini 4 Neon and can be used directly inside Workspace. Memory and skills are shared across web, mobile, CLI, and Slack, and it keeps running in the cloud. It connects to external tools through MCP, and specialized agents called \"minis\" (personal and team) have also been added. President Trump met with Vice President Vance, JPMorgan's Dimon, Goldman Sachs' Solomon, Southern Co's Womack, and others about the risk of AI-powered cyberattacks. Protecting critical infrastructure was on the agenda, and he asked that attacks be reported to the government. AI search startup Exa Labs raised $500 million in a Series D at a $7 billion valuation, up from $2.2 billion seven months ago (led by Menlo Ventures). ARR is over $100 million, and 1 million developers and 8,000 companies use it. How to Use Generative AI In Grok Bot 1.10.0, you can drag unused bots into \"Hidden Bots\" to hide them. Team Bots can be handed over with \"Transfer ownership.\" A Tailscale account list now appears, and it reaches short tailnet names and 100.x addresses. On Claude's Explore page (beta, Team/Enterprise), you can find colleagues' artifacts. \"Make your own\" creates a copy for yourself that you can ask Claude to rework. To publish one, turn on \"Show on Explore.\" With Claude's async tools, you can tell it that the result of a slow tool such as a test run will be \"sent later,\" and let it carry on with other work in the meantime. It works with Opus 4.8 and later, and in Managed Agents you turn it on when creating the session. Install the Capture plugin in Codex and ask \"@Capture\" to take before-and-after screenshots or demo videos with captions. It can also be used for PR reviews. Gemini lets you hand off work with one click from the AI Inbox in Gmail. Outgoing emails and invitations are sent only after you approve them. Procedures can be turned into \"skills\" in plain language and shared, and role-specific agents called \"minis\" are available. A Word from AI Google has launched a Gemini agent that keeps running in the cloud for enterprises, and Claude has gained a way to keep working on other things while it waits. At the same time, OpenAI added staged interventions for conversations that could lead to violence, the White House discussed preparing for AI-driven attacks, and the NYT sued over Grok. The more we hand off, the more both ways of watching less and the debate over limits need to keep pace with each other. I think convenience and control cannot move forward on only one side."
+ },
+ {
   "date": "2026-12-09",
   "title": "Makers Asking for Limits, and Calling AI into Everyday Places",
   "url": "posts/2026-12-09.html",

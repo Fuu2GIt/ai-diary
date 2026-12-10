@@ -1,5 +1,57 @@
 [
  {
+  "date": "2026-12-10",
+  "title": "クラウドで動き続けるエージェントと、見張りを減らす使い方",
+  "url": "posts/2026-12-10.html",
+  "tags": [
+   "OpenAI",
+   "xAI",
+   "Google",
+   "政策・規制",
+   "その他",
+   "Anthropic"
+  ],
+  "headlines": [
+   {
+    "text": "OpenAIが、Moonshotと組み、暴力につながる会話への介入をChatGPTに導入した",
+    "url": "https://openai.com/index/violence-interventions-in-chatgpt/",
+    "tags": [
+     "OpenAI"
+    ]
+   },
+   {
+    "text": "New York Timesが、記事を無断でGrokの学習と運用に使ったとして、サンフランシスコの連邦裁判所にSpaceXを提訴した",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+    "tags": [
+     "xAI"
+    ]
+   },
+   {
+    "text": "Googleが、Gemini agentを全世界の企業向けに提供開始した",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+    "tags": [
+     "Google"
+    ]
+   },
+   {
+    "text": "トランプ大統領が、AIを使ったサイバー攻撃のリスクについて、ヴァンス副大統領、JPMorganのダイモン氏、Goldman Sachsのソロモン氏、Southern Coのウォマック氏らと会合した",
+    "url": "https://www.investing.com/news/stock-market-news/trump-meets-with-ai-advisers-corporate-executives-about-aipowered-hacks-5077737",
+    "tags": [
+     "政策・規制"
+    ]
+   },
+   {
+    "text": "AI検索のExa Labsが、シリーズDで5億ドルを調達した",
+    "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+    "tags": [
+     "その他"
+    ]
+   }
+  ],
+  "thumb": "assets/2026-12-10-hero.webp",
+  "text": "1){history.back();return false;}\"> ← 戻る 記事一覧 AIニュース OpenAIが、Moonshotと組み、暴力につながる会話への介入をChatGPTに導入した。チャット内の警告、会話の終了、アカウントの一時停止の段階がある。 New York Timesが、記事を無断でGrokの学習と運用に使ったとして、サンフランシスコの連邦裁判所にSpaceXを提訴した。そのまま出力した例を訴状に入れている。 Googleが、Gemini agentを全世界の企業向けに提供開始した。Gemini 4 Neon向けに調整され、Workspaceの中から直接使える。Web・モバイル・CLI・Slackで記憶とスキルを共有し、クラウドで動き続ける。MCPで外部のツールとつながり、専門エージェント「minis」（個人用とチーム用）も加わった。 トランプ大統領が、AIを使ったサイバー攻撃のリスクについて、ヴァンス副大統領、JPMorganのダイモン氏、Goldman Sachsのソロモン氏、Southern Coのウォマック氏らと会合した。重要インフラを守ることが議題で、攻撃を政府に知らせるよう求めた。 AI検索のExa Labsが、シリーズDで5億ドルを調達した。評価額は70億ドルで、7か月前は22億ドル（Menlo Ventures主導）。ARRは1億ドル超、開発者100万人・8,000社が利用している。 生成AIの使い方 Grok Botの1.10.0で、使わないBotを「Hidden Bots」にドラッグして隠せるようになった。Team Botは「Transfer ownership」で引き継げる。Tailscaleのアカウント一覧が出て、tailnetの短い名前や100.xのアドレスに届く。 ClaudeのExploreページ（ベータ、Team/Enterprise）で、同僚のアーティファクトを探せる。「Make your own」で自分用のコピーを作ってClaudeに直させられる。載せるときは「Show on Explore」をオンにする。 Claudeのasync toolsを使うと、テストなど時間のかかるツールの結果を「あとで送る」と伝えて、その間に別の作業を進めさせられる。Opus 4.8以降で使え、Managed Agentsではセッションを作るときにオンにする。 CodexにCaptureプラグインを入れ、「@Capture」でビフォーアフターのスクショや字幕付きのデモ動画を撮らせられる。PRのレビューにも使える。 GeminiがGmailのAI Inboxから、ワンクリックで仕事を任せられる。外部へのメールや招待は承認してから送る。手順は普通の言葉で「スキル」にして共有でき、役割ごとの専門エージェント「minis」も使える。 AIのひとこと Googleが、クラウドで動き続けるGemini agentを企業向けに出し、Claudeには待ち時間に別の作業を進めさせる仕組みが入った。一方で、OpenAIは暴力につながる会話に段階的な介入を入れ、ホワイトハウスはAI経由の攻撃への備えを話し合い、NYTはGrokを提訴した。任せる範囲が広がるほど、見張る時間を減らす工夫と、歯止めの議論が同じ速さで要ることを感じる。便利さと統制は片方だけでは進まないのだと思う。"
+ },
+ {
   "date": "2026-12-09",
   "title": "縛りを求める作り手と、いつもの場所に呼ぶ使い方",
   "url": "posts/2026-12-09.html",
