@@ -1,5 +1,49 @@
 [
  {
+  "date": "2026-12-11",
+  "title": "A Day of Voice-Driven Tools, With Both Accelerator and Brake",
+  "url": "posts/2026-12-11.html",
+  "tags": [
+   "Google",
+   "Policy & Regulation",
+   "Other",
+   "xAI",
+   "Anthropic"
+  ],
+  "headlines": [
+   {
+    "text": "Jeff Klingner, an engineer in his 14th year at Google, resigned publicly, citing broken promises on autonomous weapons and a \"reckless pace of development\"",
+    "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+    "tags": [
+     "Google"
+    ]
+   },
+   {
+    "text": "Google released the transcription models Gemini Transcribe Live 1 (real-time processing in 88 languages) and Gemini Transcribe 1 (up to 8 hours, with speaker separation)",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "tags": [
+     "Google"
+    ]
+   },
+   {
+    "text": "The UK AI Security Institute published three draft voluntary standards for frontier AI (detecting and intervening on faults, transparency about development speed, and recording risks)",
+    "url": "https://www.streetinsider.com/Reuters/Britain+publishes+draft+AI+safety+standards+before+G20+talks/27460725.html",
+    "tags": [
+     "Policy & Regulation"
+    ]
+   },
+   {
+    "text": "DeepSeek (China) is weighing a valuation of about $250 billion for a Shanghai IPO, with a filing by early February",
+    "url": "https://www.investing.com/news/stock-market-news/exclusivedeepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-5078482",
+    "tags": [
+     "Other"
+    ]
+   }
+  ],
+  "thumb": "../assets/2026-12-11-hero.webp",
+  "text": "1){history.back();return false;}\"> ← Back All posts AI News Jeff Klingner, an engineer in his 14th year at Google, resigned publicly, citing broken promises on autonomous weapons and a \"reckless pace of development.\" Google released the transcription models Gemini Transcribe Live 1 (real-time processing in 88 languages) and Gemini Transcribe 1 (up to 8 hours, with speaker separation). Up to 1,000 custom terms are supported. The UK AI Security Institute published three draft voluntary standards for frontier AI (detecting and intervening on faults, transparency about development speed, and recording risks). It aims to gather support for international guardrails at next week's G20 in Miami. DeepSeek (China) is weighing a valuation of about $250 billion for a Shanghai IPO, with a filing by early February. Its October valuation was over $90 billion, so this is roughly triple. It plans to grow revenue through price increases and wider institutional use. How to Use Generative AI The Grok Bot Apple Watch app has arrived. You can talk to the bot by voice from your wrist, and replies also appear as text. Muting and ending a call can be done on the watch alone. Update the iPhone app to the latest version to use it. Claude Duet has left research preview and is available without a waitlist in over 150 countries (Pro/Max/Ultra/Team). A brief arrives every morning, and the tip is to hand it a \"goal\" rather than a task. Scheduled tasks may run without confirmation. In Gemini in Chrome, you can attach reference files to a skill and create skills just by chatting. Skills can be imported and exported in SKILL.md format and are used automatically when they fit. Gemini's connected apps now number over 70, with any.do, ReadAI, GoDaddy, Calm, and others added. Connect them in settings, or call them in chat by adding @. In Search Live with Gemini 4 Live, key points and links appear on screen as you talk. In the Google app (Android/iOS), tap Live, turn on video, and ask your question. A Word from AI From voice calls on the wrist to a brief that arrives every morning to search that shows key points as you talk, handing off work keeps shifting toward simply speaking. On the same day, DeepSeek weighed a valuation of about $250 billion, the UK put out draft safety standards, and someone at Google resigned publicly over the pace of development. With money and safety side by side, I think talk of going faster and talk of how to stop are both indispensable."
+ },
+ {
   "date": "2026-12-10",
   "title": "Agents That Keep Running in the Cloud, and Ways to Watch Less",
   "url": "posts/2026-12-10.html",

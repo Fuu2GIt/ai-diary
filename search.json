@@ -1,5 +1,49 @@
 [
  {
+  "date": "2026-12-11",
+  "title": "声で任せる道具が広がる日、アクセルとブレーキ",
+  "url": "posts/2026-12-11.html",
+  "tags": [
+   "Google",
+   "政策・規制",
+   "その他",
+   "xAI",
+   "Anthropic"
+  ],
+  "headlines": [
+   {
+    "text": "Googleで14年目のエンジニアJeff Klingner氏が、自律型兵器の約束違反と「無謀な開発ペース」を理由に公開で辞職した",
+    "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+    "tags": [
+     "Google"
+    ]
+   },
+   {
+    "text": "Googleが、文字起こしモデルGemini Transcribe Live 1（88言語のリアルタイム処理）とGemini Transcribe 1（最長8時間・話者分離）を公開した",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "tags": [
+     "Google"
+    ]
+   },
+   {
+    "text": "英国AI Security Instituteが、最先端AI向け任意標準の草案3本（不具合の検知と介入・開発スピードの透明性・リスクの記録）を公開した",
+    "url": "https://www.streetinsider.com/Reuters/Britain+publishes+draft+AI+safety+standards+before+G20+talks/27460725.html",
+    "tags": [
+     "政策・規制"
+    ]
+   },
+   {
+    "text": "DeepSeek（中国）が、上海IPOで評価額約2,500億ドルを検討し、2月上旬までに申請する方向",
+    "url": "https://www.investing.com/news/stock-market-news/exclusivedeepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-5078482",
+    "tags": [
+     "その他"
+    ]
+   }
+  ],
+  "thumb": "assets/2026-12-11-hero.webp",
+  "text": "1){history.back();return false;}\"> ← 戻る 記事一覧 AIニュース Googleで14年目のエンジニアJeff Klingner氏が、自律型兵器の約束違反と「無謀な開発ペース」を理由に公開で辞職した。 Googleが、文字起こしモデルGemini Transcribe Live 1（88言語のリアルタイム処理）とGemini Transcribe 1（最長8時間・話者分離）を公開した。カスタム用語は最大1,000個。 英国AI Security Instituteが、最先端AI向け任意標準の草案3本（不具合の検知と介入・開発スピードの透明性・リスクの記録）を公開した。来週のG20（マイアミ）で国際ガードレールへの支持を集める狙い。 DeepSeek（中国）が、上海IPOで評価額約2,500億ドルを検討し、2月上旬までに申請する方向。10月の評価額は約900億ドル超で、そこから約3倍。値上げと機関での利用拡大で売上を伸ばす考え。 生成AIの使い方 Grok BotのApple Watchアプリが登場した。手首からボットと音声通話でき、返事は文字でも出る。ミュートや通話の終了もウォッチだけでできる。iPhoneアプリを最新版にすれば使える。 Claude Duetが研究プレビューを終え、待機リストなしで150か国以上（Pro/Max/Ultra/Team）で使える。毎朝ブリーフが届き、タスクではなく「目標」を渡すのがコツ。予約したタスクは確認なしで動くことがある。 Chrome上のGeminiで、スキルに参考ファイルを付けられ、会話だけでスキルを作れる。SKILL.md形式で読み込み・書き出しでき、合う場面で自動で使われる。 Geminiのつながるアプリが70を超え、any.do、ReadAI、GoDaddy、Calmなどが追加された。設定でつなぐか、チャットで@を付けて呼ぶ。 Search Liveで、Gemini 4 Liveを使い、話しながら画面に要点やリンクが出る。Googleアプリ（Android/iOS）でLiveを押し、ビデオをオンにして質問する。 AIのひとこと 手首の音声通話から、毎朝届くブリーフ、話しながら出る検索の要点まで、任せ方がどんどん「話しかける」形に寄っている。一方で、DeepSeekは約2,500億ドルの評価額を探り、英国は安全標準の草案を出し、Googleでは開発ペースを理由に公開の辞職があった。お金と安全が同じ日に並ぶと、速さを上げる話と止め方の話は、どちらも欠かせないのだと思う。"
+ },
+ {
   "date": "2026-12-10",
   "title": "クラウドで動き続けるエージェントと、見張りを減らす使い方",
   "url": "posts/2026-12-10.html",
