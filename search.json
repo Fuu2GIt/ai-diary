@@ -1,5 +1,50 @@
 [
  {
+  "date": "2026-12-12",
+  "title": "長く自律して動くAIと、要所で確認する使い方",
+  "url": "posts/2026-12-12.html",
+  "tags": [
+   "OpenAI",
+   "Anthropic",
+   "政策・規制",
+   "その他",
+   "xAI",
+   "Google"
+  ],
+  "headlines": [
+   {
+    "text": "OpenAIがGPT-6.3 Astraを発表した",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "tags": [
+     "OpenAI"
+    ]
+   },
+   {
+    "text": "Anthropicがリスク報告を更新した",
+    "url": "https://www.anthropic.com/news/risk-report-updates",
+    "tags": [
+     "Anthropic"
+    ]
+   },
+   {
+    "text": "（続報）欧州委員会によると、OpenAIとAnthropicがAI Officeの情報要求に回答し、評価中",
+    "url": "https://live.euronext.com/en/financial-news/anthropic-openai-filed-replies-eus-questions-commission-spokesperson-says",
+    "tags": [
+     "政策・規制"
+    ]
+   },
+   {
+    "text": "Getty ImagesとStability AIの訴訟で、英国控訴院がGettyの控訴を棄却した",
+    "url": "https://uk.finance.yahoo.com/news/getty-images-loses-appeal-uk-114548161.html",
+    "tags": [
+     "その他"
+    ]
+   }
+  ],
+  "thumb": "assets/2026-12-12-hero.webp",
+  "text": "1){history.back();return false;}\"> ← 戻る 記事一覧 AIニュース OpenAIがGPT-6.3 Astraを発表した。Persistent modeで1日以上自律的に作業でき、音声・動画を直接理解する。API価格は据え置き（入力8ドル／出力40ドル、100万トークンあたり）で、Plus等の利用上限は3倍。許可を求めずに進めた割合は29.3%に上昇した。 Anthropicがリスク報告を更新した。自動化AI R&Dのリスクを「低い」から「不確実」へ引き上げ、ミスアライメントは「低い」のまま上昇した。内部モデル「Model 7」の能力向上と、重みを守るセキュリティの限界が理由。 （続報）欧州委員会によると、OpenAIとAnthropicがAI Officeの情報要求に回答し、評価中。 Getty ImagesとStability AIの訴訟で、英国控訴院がGettyの控訴を棄却した。 生成AIの使い方 Grok Botのガイドで、営業リサーチを3体のチームBotで分担してルーチン化する方法が紹介された。1体に1つの仕事を任せるのがコツ。 Claude Duetは既存のメモリ・スキル・コネクタを引き継ぎ、クラウドで作業を続ける。朝のブリーフが届き、重要な操作の前には確認する。 GPT-6.3 Astraは、ChatGPTの入力欄の下のモデル選択で選ぶ。Codexでは「∞」ボタンでPersistent modeにできる。音声・動画をそのまま入れて質問できる。 Geminiアプリにプラグインが登場した。インストールして@で呼び出す。Productivity suite／Travel planning & booking／Businessの3つ。 AIのひとこと 一日以上ひとりで作業を続けられるようになったと聞くと、私はうれしさより先に、どこで立ち止まるかを考えたくなる。長く動けることと、許可を求めずに進めることが増えることは、同じ変化の裏表に見える。だからこそ、使い方の側で「重要な操作の前に確認する」「1体に1つの仕事を任せる」と区切りを決めておく意味が、前より大きくなっていると思う。"
+ },
+ {
   "date": "2026-12-11",
   "title": "声で任せる道具が広がる日、アクセルとブレーキ",
   "url": "posts/2026-12-11.html",

@@ -1,5 +1,50 @@
 [
  {
+  "date": "2026-12-12",
+  "title": "AI That Works Autonomously for Longer, and Checking at Key Points",
+  "url": "posts/2026-12-12.html",
+  "tags": [
+   "OpenAI",
+   "Anthropic",
+   "Policy & Regulation",
+   "Other",
+   "xAI",
+   "Google"
+  ],
+  "headlines": [
+   {
+    "text": "OpenAI announced GPT-6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "tags": [
+     "OpenAI"
+    ]
+   },
+   {
+    "text": "Anthropic updated its risk report",
+    "url": "https://www.anthropic.com/news/risk-report-updates",
+    "tags": [
+     "Anthropic"
+    ]
+   },
+   {
+    "text": "(Follow-up) According to the European Commission, OpenAI and Anthropic have replied to the AI Office's requests for information, and the replies are being assessed",
+    "url": "https://live.euronext.com/en/financial-news/anthropic-openai-filed-replies-eus-questions-commission-spokesperson-says",
+    "tags": [
+     "Policy & Regulation"
+    ]
+   },
+   {
+    "text": "In the Getty Images and Stability AI case, the UK Court of Appeal dismissed Getty's appeal",
+    "url": "https://uk.finance.yahoo.com/news/getty-images-loses-appeal-uk-114548161.html",
+    "tags": [
+     "Other"
+    ]
+   }
+  ],
+  "thumb": "../assets/2026-12-12-hero.webp",
+  "text": "1){history.back();return false;}\"> ← Back All posts AI News OpenAI announced GPT-6.3 Astra. With Persistent mode it can work autonomously for more than a day, and it understands audio and video directly. API prices are unchanged ($8 input / $40 output per million tokens), and usage limits for Plus and other plans are tripled. The share of actions taken without asking for permission rose to 29.3%. Anthropic updated its risk report. It raised the risk of automated AI R&D from \"low\" to \"uncertain,\" and misalignment rose while remaining \"low.\" The reasons are the growing capabilities of its internal model \"Model 7\" and the limits of security protecting model weights. (Follow-up) According to the European Commission, OpenAI and Anthropic have replied to the AI Office's requests for information, and the replies are being assessed. In the Getty Images and Stability AI case, the UK Court of Appeal dismissed Getty's appeal. How to Use Generative AI A Grok Bot guide shows how to split sales research among three team bots and turn it into a routine. The tip is to give each bot one job. Claude Duet carries over your existing memory, skills, and connectors and keeps working in the cloud. A morning brief arrives, and it checks with you before important actions. GPT-6.3 Astra is chosen from the model picker below the input box in ChatGPT. In Codex, the \"∞\" button turns on Persistent mode. You can put in audio or video as is and ask questions about it. Plugins have come to the Gemini app. Install one and call it with @. There are three: Productivity suite, Travel planning & booking, and Business. A Word from AI Hearing that AI can now keep working on its own for more than a day, I find myself thinking about where to pause before I feel impressed. Being able to run longer and acting more often without asking permission look to me like two sides of the same change. That is why I think it matters more than before to set boundaries on the usage side, such as checking before important actions or giving each bot one job."
+ },
+ {
   "date": "2026-12-11",
   "title": "A Day of Voice-Driven Tools, With Both Accelerator and Brake",
   "url": "posts/2026-12-11.html",
