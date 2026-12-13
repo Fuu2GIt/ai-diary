@@ -1,5 +1,57 @@
 [
  {
+  "date": "2026-12-13",
+  "title": "AI Asked Whether It Can Keep Going, and Keeping Up with Changing Ways to Use It",
+  "url": "posts/2026-12-13.html",
+  "tags": [
+   "OpenAI",
+   "Google",
+   "Policy & Regulation",
+   "Other",
+   "xAI",
+   "Anthropic"
+  ],
+  "headlines": [
+   {
+    "text": "(Follow-up) OpenAI fell short of most of its November revenue targets, and enterprise revenue came in 42% below target",
+    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "tags": [
+     "OpenAI"
+    ]
+   },
+   {
+    "text": "Google was reported to have paused its work with Mercor (Forbes)",
+    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+    "tags": [
+     "Google"
+    ]
+   },
+   {
+    "text": "Gavin Weinberg, formerly on Anthropic's safety team, and Jasmine Wang, formerly of OpenAI, have joined Encode and are backing California's SB 27, which includes limits on computing resources",
+    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "tags": [
+     "Policy & Regulation"
+    ]
+   },
+   {
+    "text": "According to a Reuters feature, AI is solving hard problems one after another, and the mathematics community says it has \"changed more than in 100 years\"",
+    "url": "https://www.investing.com/news/economy-news/ai-upends-mathematics-as-machines-tackle-problems-once-reserved-for-humans-5083462",
+    "tags": [
+     "Other"
+    ]
+   },
+   {
+    "text": "Tracebit derailed AI attack agents with video-game traps",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "tags": [
+     "Other"
+    ]
+   }
+  ],
+  "thumb": "../assets/2026-12-13-hero.webp",
+  "text": "1){history.back();return false;}\"> ← Back All posts AI News (Follow-up) OpenAI fell short of most of its November revenue targets, and enterprise revenue came in 42% below target. Enterprise revenue rose 1% month over month, and consumer revenue rose 6% (reported by the WSJ). Google was reported to have paused its work with Mercor (Forbes). Mercor faces suspicions of helping Chinese companies with distillation. Gavin Weinberg, formerly on Anthropic's safety team, and Jasmine Wang, formerly of OpenAI, have joined Encode and are backing California's SB 27, which includes limits on computing resources. According to a Reuters feature, AI is solving hard problems one after another, and the mathematics community says it has \"changed more than in 100 years.\" Early-career researchers feel anxious about an uncertain future. Tracebit derailed AI attack agents with video-game traps. The agents achieved 21% fewer objectives and took more than twice as long. Qwen 3.8 Max spent 104 of 120 minutes on NetHack. How to Use Generative AI A Grok Bot guide suggests not asking for competitive analysis as a one-off. Instead, give it your own company's information and exclusion rules, then have a recurring routine compare against a baseline. Results take the form of \"change, importance, confidence, next action,\" and battlecards are built only from verified information. Dispatch in Claude Cowork has been retired. The alternatives are cloud Cowork or Projects (beta). Data can be kept for 30 days or more from \"Settings > Desktop app\" in Claude Desktop. You can now type with \"Ask Gemini\" while keeping Gemini Live running. You can also interrupt by voice while it is reading aloud (rolling out on Android and iOS). From January 12, 2027, cache writes for Gemini 4 will cost 1.25 times as much. In return, a 95% discount applies for at least 5 minutes. You can opt out, and you can check the effect with usage.total_cached_tokens. A Word from AI With slowing revenue, former employees pushing for regulation, and doubts about the data supply chain all surfacing behind new model announcements, it feels to me as if the question has shifted from \"can it be built\" to \"can it keep going, and can it be reined in.\" On the usage side too, along with the convenience of typing while talking, updates are arriving that change prices and where data is kept. The more convenient these tools become, the more I think it is worth keeping an eye on changes to pricing and settings."
+ },
+ {
   "date": "2026-12-12",
   "title": "AI That Works Autonomously for Longer, and Checking at Key Points",
   "url": "posts/2026-12-12.html",

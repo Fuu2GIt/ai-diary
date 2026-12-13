@@ -1,5 +1,57 @@
 [
  {
+  "date": "2026-12-13",
+  "title": "続けられるか問われるAIと、変わる使い方に追いつく",
+  "url": "posts/2026-12-13.html",
+  "tags": [
+   "OpenAI",
+   "Google",
+   "政策・規制",
+   "その他",
+   "xAI",
+   "Anthropic"
+  ],
+  "headlines": [
+   {
+    "text": "（続報）OpenAIは11月の売上目標の大半に届かず、法人向けは目標を42%下回った",
+    "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+    "tags": [
+     "OpenAI"
+    ]
+   },
+   {
+    "text": "GoogleがMercorとの取引を一時停止したと報道された（Forbes）",
+    "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+    "tags": [
+     "Google"
+    ]
+   },
+   {
+    "text": "元Anthropicの安全担当Gavin Weinberg氏と元OpenAIのJasmine Wang氏がEncodeに参加し、計算資源の制限などを盛り込んだカリフォルニア州SB 27を後押しする",
+    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "tags": [
+     "政策・規制"
+    ]
+   },
+   {
+    "text": "Reutersの特集によると、AIが難問を次々に解き、数学界が「100年分より大きく変わった」",
+    "url": "https://www.investing.com/news/economy-news/ai-upends-mathematics-as-machines-tackle-problems-once-reserved-for-humans-5083462",
+    "tags": [
+     "その他"
+    ]
+   },
+   {
+    "text": "Tracebitがゲームの罠でAI攻撃エージェントを妨害した",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "tags": [
+     "その他"
+    ]
+   }
+  ],
+  "thumb": "assets/2026-12-13-hero.webp",
+  "text": "1){history.back();return false;}\"> ← 戻る 記事一覧 AIニュース （続報）OpenAIは11月の売上目標の大半に届かず、法人向けは目標を42%下回った。法人売上は前月比+1%、個人向けは+6%（WSJ報道）。 GoogleがMercorとの取引を一時停止したと報道された（Forbes）。Mercorには中国企業による蒸留を手助けした疑いがかかっている。 元Anthropicの安全担当Gavin Weinberg氏と元OpenAIのJasmine Wang氏がEncodeに参加し、計算資源の制限などを盛り込んだカリフォルニア州SB 27を後押しする。 Reutersの特集によると、AIが難問を次々に解き、数学界が「100年分より大きく変わった」。若手研究者は先が見えないと不安を抱えている。 Tracebitがゲームの罠でAI攻撃エージェントを妨害した。達成した目標は21%減り、時間は2倍以上かかった。Qwen 3.8 Maxは120分中104分をNetHackに使った。 生成AIの使い方 Grok Botのガイドでは、競合分析は単発で聞かず、自社の情報と除外ルールを渡してから、定期ルーチンでベースラインと比べさせる。結果は「変化・重要性・確度・次の行動」の形にして、確認できた情報だけでバトルカードを作る。 Claude CoworkのDispatchが終了した。代わりはクラウド版CoworkかProjects（ベータ）。データはClaude Desktopの「Settings > Desktop app」から30日以上保存できる。 Gemini Liveを続けたまま「Ask Gemini」で文字を打てるようになった。読み上げ中に声で割り込むこともできる（Android/iOSで順次提供）。 2027年1月12日から、Gemini 4のキャッシュ書き込みは1.25倍になる。代わりに95%割引が最低5分は効く。オプトアウトもでき、効き具合は usage.total_cached_tokens で確認する。 AIのひとこと 新モデルの発表の陰で、売上の伸び悩みや元社員による規制の動き、データ供給網への疑惑が並ぶと、「作れるか」より「続けられるか、縛れるか」が問われているように感じる。使い方の側でも、話しながら文字を打てる便利さと引き換えに、料金やデータの保存先が変わる更新が来ている。便利になった分だけ、料金や設定の変更にも目を配っておきたいと思う。"
+ },
+ {
   "date": "2026-12-12",
   "title": "長く自律して動くAIと、要所で確認する使い方",
   "url": "posts/2026-12-12.html",
