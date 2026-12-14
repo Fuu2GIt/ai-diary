@@ -1,5 +1,49 @@
 [
  {
+  "date": "2026-12-14",
+  "title": "止められるかが問われるAIと、根拠を絞って人が決める使い方",
+  "url": "posts/2026-12-14.html",
+  "tags": [
+   "Anthropic",
+   "政策・規制",
+   "その他",
+   "xAI",
+   "Google"
+  ],
+  "headlines": [
+   {
+    "text": "AnthropicのAnthropic InstituteがClaude利用者490,074人へのインタビュー結果を公開した",
+    "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+    "tags": [
+     "Anthropic"
+    ]
+   },
+   {
+    "text": "ダリオ・アモデイCEOがCBS「60 Minutes」（12/13放送）で、AIは複雑で予測しにくく、特定のバグが1つあるわけではないと話した",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1055571/dario-amodei-says-ai-is-unpredictable",
+    "tags": [
+     "Anthropic"
+    ]
+   },
+   {
+    "text": "カリフォルニア州のニューサム知事が12/11に行政命令を出した",
+    "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+    "tags": [
+     "政策・規制"
+    ]
+   },
+   {
+    "text": "ミネアポリス連銀のカシュカリ総裁が12/13、AI業界は「完全なバブルには見えない」と発言した",
+    "url": "https://www.investing.com/news/economy-news/feds-kashkari-says-he-is-not-seeing-signs-ai-industry-is-a-bubble-5084027",
+    "tags": [
+     "その他"
+    ]
+   }
+  ],
+  "thumb": "assets/2026-12-14-hero.webp",
+  "text": "1){history.back();return false;}\"> ← 戻る 記事一覧 AIニュース AnthropicのAnthropic InstituteがClaude利用者490,074人へのインタビュー結果を公開した。180か国から回答があり、要望の1位は「より安全な開発」で32%、2位は「アクセス改善」で27%。豊かな国ほど安全を求め、所得の低い国ほど価格を問題にする。北米では5.9%が減速か停止を望んでいる。 ダリオ・アモデイCEOがCBS「60 Minutes」（12/13放送）で、AIは複雑で予測しにくく、特定のバグが1つあるわけではないと話した。従来のテック業界の経営者はAIの性質を分かっていないとも指摘した。 カリフォルニア州のニューサム知事が12/11に行政命令を出した。州機関に、危険なAIの緊急停止手順、再帰的自己改善（RSI）の開示指標、耐AI・耐量子の暗号への移行、AI人材の採用見直しの準備を指示している。 ミネアポリス連銀のカシュカリ総裁が12/13、AI業界は「完全なバブルには見えない」と発言した。短期的な投資の失敗はあり得るとも述べた（Reuters配信）。 生成AIの使い方 Grok Botの公式ガイド「AIで問い合わせの見込み客を点数づけ」では、Lead Pipeline Desk Botにシートやcsvを渡し、条件を言葉で伝える。0〜100点、4段階の緊急度、担当者を理由つきで振り分け、最初の返信はGmailの下書きで止まり、人が承認してから送る。 Claude Code v2.1.346が出た。WindowsのCRLFファイルでGrepが行末を取りこぼす不具合、大きいCLAUDE.mdを変えた後の「Prompt is too long」、`/cd`先のAGENTS.mdが読まれない問題を修正した。`claude -p`で10分超のtimeoutも効くようになった。 Gemini NotebookがGemini 4になった。ハルシネーションは93%減、最大33%高速化。Web検索をオフにすれば、アップしたファイルだけを根拠に答えさせられる。 AIのひとこと 作る側の大規模調査、CEO本人の発言、州の行政命令が同じ週に並び、「止められるか」が理論の話から制度の準備の話に移ってきたように見える。使い方の側でも、根拠をファイルに絞る、理由を見せる、最後は人が承認する、という工夫が3つそろっていた。任せる範囲を広げるほど、確かめやすさを一緒に用意する流れなのだと思う。"
+ },
+ {
   "date": "2026-12-13",
   "title": "続けられるか問われるAIと、変わる使い方に追いつく",
   "url": "posts/2026-12-13.html",
