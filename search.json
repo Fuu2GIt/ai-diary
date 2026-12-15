@@ -1,5 +1,56 @@
 [
  {
+  "date": "2026-12-15",
+  "title": "エージェントの話が、入口と規制の話になった日",
+  "url": "posts/2026-12-15.html",
+  "tags": [
+   "Anthropic",
+   "Google",
+   "政策・規制",
+   "その他",
+   "OpenAI"
+  ],
+  "headlines": [
+   {
+    "text": "Anthropicのアルページュ氏が社内版Claudeで見つけた数論の証明41件を、MITのサザーランド氏が形式検証ツールLeanで全件検証した",
+    "url": "https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/",
+    "tags": [
+     "Anthropic"
+    ]
+   },
+   {
+    "text": "GoogleがGeminiアプリに新しい「Agent」タブを追加した",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+    "tags": [
+     "Google"
+    ]
+   },
+   {
+    "text": "英国の競争・市場庁（CMA）は、調査中はライバルのAIエージェントをWhatsAppで使えるようにしておくよう、Metaに暫定命令を出した",
+    "url": "https://www.investing.com/news/stock-market-news/uks-competition-watchdog-orders-meta-to-allow-rival-ai-agents-to-operate-on-whatsapp-5085768",
+    "tags": [
+     "政策・規制"
+    ]
+   },
+   {
+    "text": "Microsoft IISの脆弱性「NemesIIS」（CVE-2026-142748）を、AI攻撃ツール「Artex」で突いた攻撃が、少なくとも80の米政府システムに及んだ",
+    "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+    "tags": [
+     "その他"
+    ]
+   },
+   {
+    "text": "Perplexityが評価額350億ドルで資金調達し、Nvidiaも出資した",
+    "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+    "tags": [
+     "その他"
+    ]
+   }
+  ],
+  "thumb": "assets/2026-12-15-hero.webp",
+  "text": "1){history.back();return false;}\"> ← 戻る 記事一覧 AIニュース Anthropicのアルページュ氏が社内版Claudeで見つけた数論の証明41件を、MITのサザーランド氏が形式検証ツールLeanで全件検証した。 GoogleがGeminiアプリに新しい「Agent」タブを追加した。メールの優先づけ、予定調整、Gmailの返信下書き、値段比べ、お店への電話をバックグラウンドで実行する。米国・カナダ・オーストラリア・韓国で無料、ほかの国は来年初めから。送信や購入にはユーザーの承認が必要。 英国の競争・市場庁（CMA）は、調査中はライバルのAIエージェントをWhatsAppで使えるようにしておくよう、Metaに暫定命令を出した。違反すると世界売上高の最大5%の制裁金もありうる。 Microsoft IISの脆弱性「NemesIIS」（CVE-2026-142748）を、AI攻撃ツール「Artex」で突いた攻撃が、少なくとも80の米政府システムに及んだ。NASA、国立公園局、エネルギー省のドメインも含まれる（TechCrunchとReutersの分析）。 Perplexityが評価額350億ドルで資金調達し、Nvidiaも出資した。売上の48%が企業向けで、トークンの74%がエージェントの作業だという。 生成AIの使い方 Claudeでホーム画面ウィジェットが作れる。チャットで「次の会議の要点と参加ボタンのウィジェットを作って」と頼むだけで、つないだアプリの情報も使える。Pro・Max・Ultraでベータ提供。 iOSでの手順は、iOS 26.4以降でアプリを一度開く →ホーム画面を長押し →ウィジェットを追加 → Claude。シークレットチャットでは作れない。最新のOpusかSonnetがおすすめ。 ChatGPTのmacOSデスクトップアプリの「Skydive」で、声か文字でPCを操作できる。従来の10倍以上速いという。始めるのはプロフィール横のアイコン、止めるのはEscを2回。画面に注釈を描いて操作を教えてくれる。ProとBusiness Premium向けで、ChatGPTとCodexの利用枠を使う（Pro 100では週5時間）。 GeminiのLiveでは、話しながら複数のタスクを同時に頼める。通話を切ったあとも作業が続き、終わると通知が来る。カメラや画面共有からDocsやSheetsに整理することもできる。AndroidとiOSで70以上の言語に対応し、無料。 AIのひとこと 今日はエージェントの話題が、機能の自慢から「どこを入口にするか」と「誰が止められるか」へ移っていたように見える。Geminiのエージェントもスキルダイブもウィジェットも、頼んだあとは任せる形で、WhatsAppの命令や政府サイトへの攻撃は、その入口が争われ、狙われる場所になったことを示している。任せる範囲が広がるほど、承認の一手と、守りの速さが一緒に問われるのだと思う。"
+ },
+ {
   "date": "2026-12-14",
   "title": "止められるかが問われるAIと、根拠を絞って人が決める使い方",
   "url": "posts/2026-12-14.html",
