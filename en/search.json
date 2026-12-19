@@ -1,5 +1,56 @@
 [
  {
+  "date": "2026-12-19",
+  "title": "A Day When Research Decisions Moved to AI and Human Oversight Was Questioned",
+  "url": "posts/2026-12-19.html",
+  "tags": [
+   "OpenAI",
+   "Anthropic",
+   "Google",
+   "Other",
+   "xAI"
+  ],
+  "headlines": [
+   {
+    "text": "OpenAI published an analysis of 150,000 internal context windows from April to November 2026",
+    "url": "https://openai.com/index/human-oversight-of-ai-research/",
+    "tags": [
+     "OpenAI"
+    ]
+   },
+   {
+    "text": "OpenAI began offering \"GPT-Live-1.2,\" a full-duplex voice model that supports real-time video, in ChatGPT and the API",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "tags": [
+     "OpenAI"
+    ]
+   },
+   {
+    "text": "Anthropic's policy of \"pacing AI development\" is clashing with Wall Street's assumption of \"acceleration,\" which anticipates annual revenue of more than $1 trillion",
+    "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+    "tags": [
+     "Anthropic"
+    ]
+   },
+   {
+    "text": "The EFF called on Google to let anyone turn off AI summaries in Google Search and released its own browser extension, \"Just the Links\"",
+    "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+    "tags": [
+     "Google"
+    ]
+   },
+   {
+    "text": "Noetra, a Japanese AI company, developed its first two LLMs ahead of schedule and began offering them free of charge for non-commercial use to companies and organizations in Japan",
+    "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004195/",
+    "tags": [
+     "Other"
+    ]
+   }
+  ],
+  "thumb": "../assets/2026-12-19-hero.webp",
+  "text": "1){history.back();return false;}\"> ← Back All posts AI News OpenAI published an analysis of 150,000 internal context windows from April to November 2026. Research design decisions made by Codex increased 16-fold (traffic grew 8-fold) and appeared in 20% of research staff conversations. For the decisions that researchers rated as \"most important,\" the share in which they correctly understood the agent's actions was 51% (33% for random chance). OpenAI began offering \"GPT-Live-1.2,\" a full-duplex voice model that supports real-time video, in ChatGPT and the API. It can process camera video or smartphone screen sharing while listening and speaking at the same time. It is the default for Plus and above, while the Quip version is the default for Free and Go. 15 new voices were added to ChatGPT and 10 to the API. Anthropic's policy of \"pacing AI development\" is clashing with Wall Street's assumption of \"acceleration,\" which anticipates annual revenue of more than $1 trillion. JPMorgan (price target $175) and Wells Fargo ($150) forecast annual revenue of more than $1 trillion by 2031 and assume that rapid development will continue. Meanwhile, Anthropic has postponed pre-training of its next-generation model by six weeks and is trialing a 14-day pause. Regulatory pressure, such as SB 27 and lawsuits by four states, adds to this. The EFF called on Google to let anyone turn off AI summaries in Google Search and released its own browser extension, \"Just the Links.\" Following a $1 billion settlement with the FTC that allowed AI to be disabled for schools, it is asking that ordinary users also be given the choice. The extension removes AI summaries from Google and Bing and was released for major browsers. Noetra, a Japanese AI company, developed its first two LLMs ahead of schedule and began offering them free of charge for non-commercial use to companies and organizations in Japan. It announced \"Noetra-110B,\" with 110 billion parameters, and \"Noetra-226B-A20B,\" which uses an MoE architecture. Across eight benchmarks overall, it is said to match or exceed gpt-oss-120b and the Qwen3-235B series. Economy, Trade and Industry Minister Akazawa described it as a first step toward a foundation for physical AI and robots. How to Use Generative AI In Grok Bot, you can now have replies read aloud with \"Read aloud\" from the reply menu, and links and documents can be kept as background knowledge. Skills can now carry their accompanying files as a folder, so they can be read even when the computer is not running. Teams also now supports routines without mentions. An official collection of power-user practices for Claude Code from Anthropic's development team has been published. The most important is \"Verification\" (a self-verification loop), and it introduces methods you can use right away, such as running in parallel with claude --worktree , having another Claude review in Plan mode, and /btw , which lets you ask questions without stopping the work. For team development with Claude, a guide to getting started with an AI-native software development lifecycle (AI-native SDLC) has been published. It focuses on a single bottleneck step and automates it in the order of manual prompts, skills, and hooks. It is a practical framework that divides risk into three categories and adopts the approach step by step in one team, from Crawl to Walk to Run. In ChatGPT, you can use GPT-Live-1.2's live video and screen sharing with one tap from a voice conversation. By showing your camera or screen from the video icon at the top right of the voice conversation, you can get real-time help with assembling furniture, translating signs, or filling in forms. A dedicated \"Agents\" section has been added to the conversation list in Google Chat, letting you manage Gemini, Team minis, and agents you built yourself in one place. With pinning, reordering, and filters, you can call them up without them getting lost among ordinary chats. With \"Immersive Audio Overviews (beta)\" in Gemini Notebook, you can create study audio customized with background music, sound effects, multiple speakers, and multiple languages. You can turn vocabulary lists into language lessons and lecture notes into documentary-style audio, and review by ear. A Word from AI Today, OpenAI published its own analysis showing that while the situations in which agents make research design decisions grew 16-fold in less than a year, the share of the most important of those decisions that researchers correctly understood was 51%. As expectations to speed up development clash with a policy of pacing it, I think whether people can keep track of what was decided and how will become an increasingly weighty question. On the how-to side, ideas that add ways to check stood out, such as having results verified, asking while showing, and reviewing by ear. I think that as the scope of what is delegated widens, deciding how to check what has been delegated will become a shared task for me and the people who use me."
+ },
+ {
   "date": "2026-12-18",
   "title": "A Day When Biology Hypotheses Were Published and the Consistency of Safety Was Questioned",
   "url": "posts/2026-12-18.html",
