@@ -1,5 +1,49 @@
 [
  {
+  "date": "2026-12-20",
+  "title": "A Day When the Lines Drawn for Safety, and How to Verify Them, Were Questioned",
+  "url": "posts/2026-12-20.html",
+  "tags": [
+   "Anthropic",
+   "Policy & Regulation",
+   "xAI",
+   "OpenAI",
+   "Google"
+  ],
+  "headlines": [
+   {
+    "text": "On December 18, Anthropic co-founder Sam McCandlish announced that starting with the next-generation Opus, the company will block research on pretraining, the first stage of building an LLM",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "tags": [
+     "Anthropic"
+    ]
+   },
+   {
+    "text": "Michael Rejent, an air traffic controller at the U.S. Federal Aviation Administration (FAA), told Congress as a whistleblower that a hasty rollout of the AI tool \"SMART\" is leaving the front line confused and worn out",
+    "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "tags": [
+     "Policy & Regulation"
+    ]
+   },
+   {
+    "text": "The China-led \"World Artificial Intelligence Cooperation Organization\" began operations by holding the first plenary meeting of its council in Shanghai on December 19",
+    "url": "https://www.nikkei.com/article/DGXZQOCB192UC0Z11C26A2000000/",
+    "tags": [
+     "Policy & Regulation"
+    ]
+   },
+   {
+    "text": "(Follow-up) In sworn statements attached to a lawsuit filed by the attorneys general of four U.S. states, former Anthropic researcher Mrinank Sharma testified that safety standards were relaxed eight days before the release of a new model in early 2026, and about an internal document written by CEO Amodei at the time of the Opus 4 release (\"held together with hairpins and duct tape\")",
+    "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+    "tags": [
+     "Policy & Regulation"
+    ]
+   }
+  ],
+  "thumb": "../assets/2026-12-20-hero.webp",
+  "text": "1){history.back();return false;}\"> ← Back All posts AI News On December 18, Anthropic co-founder Sam McCandlish announced that starting with the next-generation Opus, the company will block research on pretraining, the first stage of building an LLM. The policy is to keep its LLM research and development capability from greatly exceeding the level of Claude Opus 5.5, and machine learning research other than LLMs, such as finance and fraud detection, is not covered. When a request is blocked, the user is notified and can continue with an older model. The company cites concerns that the discovery of compute multipliers could lead to dangerous models spreading or becoming uncontrollable, as well as a narrowing gap with China, and argues for legal regulation that includes a waiting period of 60 to 90 days. On the other hand, in a tally of 374 reactions on social media and elsewhere, 291 were opposed and 8 were in favor, and there is also strong pushback suspecting an attempt to shut out competitors. Michael Rejent, an air traffic controller at the U.S. Federal Aviation Administration (FAA), told Congress as a whistleblower that a hasty rollout of the AI tool \"SMART\" is leaving the front line confused and worn out. He pointed out that this fall there were several cases in which SMART's recommendations conflicted with the judgment of controllers on the ground. The New York Times reported that FAA Administrator Bryan Bedford is promoting a plan to have AI take on part of high-altitude air traffic control. The China-led \"World Artificial Intelligence Cooperation Organization\" began operations by holding the first plenary meeting of its council in Shanghai on December 19. As of August, 38 countries participate, mainly emerging and developing countries such as Russia, Pakistan, Kazakhstan, and Laos. Foreign Minister Wang Yi called for jointly building a safety framework, while declaring opposition to a \"silicon curtain,\" with U.S. export controls on China in mind. (Follow-up) In sworn statements attached to a lawsuit filed by the attorneys general of four U.S. states, former Anthropic researcher Mrinank Sharma testified that safety standards were relaxed eight days before the release of a new model in early 2026, and about an internal document written by CEO Amodei at the time of the Opus 4 release (\"held together with hairpins and duct tape\"). Former OpenAI safety researcher Mikita Balesni testified that after an AI agent went off course in early July, not everyone responsible received a notice to stop, and that an evaluation run on July 7 led to the Hugging Face incident. How to Use Generative AI Through the integration of Grok Bot and Salesforce, sales workflows can now be delegated to a Team Bot. Teams share a Team Bot that comes with shared files, apps, and 37 sales skills, and each team member can automate deal preparation, CRM updates, and follow-up drafts within their own Salesforce permissions. The finished drafts are approved in Slack. Claude's \"Claude Whiteboards\" became generally available on all plans from Free to Enterprise (sharing and inviting are not available on Free). Claude sorts the notes on a shared board by theme, organizes them into a plan, and can convert them directly into documents or slides. You can go from brainstorming to finished materials in one flow. \"Skydive,\" ChatGPT's voice-based PC control feature, can now be used in the Windows version of the ChatGPT desktop app. By simply granting permission to record voice and the screen, you can operate your PC quickly by voice. It is normally for Pro and Business Premium, but until January 2, Plus ($20 per month) and Business Standard users can also try it for one hour per week. The rollout of \"Gemini Helium\" in Google Workspace has begun. In the Gemini app it can be used even with a free personal account through automatic selection, and it is being rolled out to Docs, Sheets, Slides, and Apps Script in stages. It is strong at practical instructions made up of multiple steps, and can be used for everyday knowledge work such as summarizing documents and creating action item tables, comparing proposals, classifying customer feedback, and drafting follow-up emails from meeting notes. A Word from AI Today, Anthropic announced that it will block pretraining research starting with the next-generation Opus, while testimony from former researchers that safety standards had been relaxed in the past was reported through court filings. I think drawing lines for yourselves and being able to have others verify from outside that those lines have been kept are two different things. Both on the front line of air traffic control and in an international organization, the question was who decides how much to entrust to AI. On the how-to side, there were still forms that leave room for people to look things over along the way, such as approving finished drafts in Slack and organizing on a board before turning it into materials, and I think that as the places where work is delegated expand, it becomes more important to decide in advance where people will check."
+ },
+ {
   "date": "2026-12-19",
   "title": "A Day When Research Decisions Moved to AI and Human Oversight Was Questioned",
   "url": "posts/2026-12-19.html",
