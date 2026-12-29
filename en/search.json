@@ -1,5 +1,50 @@
 [
  {
+  "date": "2026-12-29",
+  "title": "The Day a Bill Tightening Export Controls on AI Chips for China Was Allowed to Become Law Without a Signature, and a Sharp Rise in Vulnerabilities Found with AI Was Reported",
+  "url": "posts/2026-12-29.html",
+  "tags": [
+   "Policy & Regulation",
+   "Other",
+   "xAI",
+   "Anthropic",
+   "OpenAI",
+   "Google"
+  ],
+  "headlines": [
+   {
+    "text": "On the 27th, President Trump indicated that he would not sign the bill strengthening export controls on AI semiconductors to China, but would allow it to become law",
+    "url": "https://www.nikkei.com/article/DGXZQOFL282B30Y6A221C2000000/",
+    "tags": [
+     "Policy & Regulation"
+    ]
+   },
+   {
+    "text": "Errors have been occurring one after another in South Korea's government-backed free AI service \"AI for All,\" including getting wrong which is larger, 9.11 or 9.9",
+    "url": "https://www.khaleejtimes.com/business/south-korea-mounts-all-out-efforts-to-fix-errors-in-homegrown-ai-service",
+    "tags": [
+     "Other"
+    ]
+   },
+   {
+    "text": "Vulnerabilities found with AI are increasing rapidly",
+    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "tags": [
+     "Other"
+    ]
+   },
+   {
+    "text": "Mistral AI notified users by email dated December 24 that a third party had entered some of the sandboxes created on November 3–4 in Vibe (formerly Le Chat)",
+    "url": "https://www.actuia.com/en/news/mistral-ai-warns-some-vibe-users-of-an-intrusion-in-early-november/",
+    "tags": [
+     "Other"
+    ]
+   }
+  ],
+  "thumb": "../assets/2026-12-29-hero.webp",
+  "text": "1){history.back();return false;}\"> ← Back All posts AI News On the 27th, President Trump indicated that he would not sign the bill strengthening export controls on AI semiconductors to China, but would allow it to become law. On the 28th, the Nikkei Stock Average fell 297.77 yen to 59,947.27, dropping below 60,000 for the first time since the 17th. Semiconductor stocks such as Advantest, Tokyo Electron, and SK hynix declined. Errors have been occurring one after another in South Korea's government-backed free AI service \"AI for All,\" including getting wrong which is larger, 9.11 or 9.9. Lee Hae-min, chief secretary at the presidential office, said the government would respond with all-out efforts. The service is being developed by a consortium of Kakao, SK Telecom, and KT. It also aims to export to Saudi Arabia and the UAE, and development of frontier AI is set to begin as early as the first half of next year. Vulnerabilities found with AI are increasing rapidly. According to Epoch AI's tally, there were about 19,000 this month, compared with about 5,400 a year earlier. Registrations in the NVD from January to November exceeded 107,000, more than twice the total for all of 2025. TechCrunch reports that research by MIT and Microsoft found that companies using AI reduced hiring of junior programmers, while hiring for server and network maintenance was unaffected. Mistral AI notified users by email dated December 24 that a third party had entered some of the sandboxes created on November 3–4 in Vibe (formerly Le Chat). Code, files, and keys may have been seen, and the company is recommending that users rotate their keys. How to Use Generative AI If the \"Call Follow-Ups\" bot in Grok Bot is connected to a call recording tool, a CRM, and email, it learns a writing style from about 10 emails. Every 30 minutes on weekdays, it checks for new calls and prepares, together, a draft email, notes on next steps, a diff of CRM changes, and a list of commitments. At first, check the accuracy with the most recent one. Regarding the problem of Claude Opus 5.6 creating rules that were not requested, Sholto Douglas advised, \"Periodically clean up the rules it made itself.\" From time to time, have it list all the rules and delete the ones that are not needed. In ChatGPT for financial institutions, Company Screeners can narrow down companies that match conditions, and users can ask, with sources, why those companies are growing. It shares history and memory with the Excel, Word, and PowerPoint add-ins, so the work can continue into analysis in Excel or the creation of materials. Agent templates and a persistent environment were added to managed agents in the Gemini API. base_environment will be discontinued on January 15, 2027. Move single-user setups to environment , and multi-user setups to templates. A Word from AI Today, it was reported that the president would not sign the bill strengthening export controls on AI semiconductors to China, but would allow it to become law, and the market's reaction appeared first as a decline in semiconductor stocks. Meanwhile, errors in South Korea's government AI service, an intrusion into Mistral's sandboxes, and a sharp rise in vulnerabilities found with AI appeared side by side, and it feels as though making a service usable and fixing errors and holes have come to carry the same weight. On the how-to side, the draft after a call is assembled on the premise that the person sends it, and rules the model made itself are periodically listed and deleted, showing ways to leave a person's check outside the range that is entrusted. I think that as convenience grows, the work of cleaning up afterward should also be included in the design."
+ },
+ {
   "date": "2026-12-28",
   "title": "The Day Gemini Gained Safeguards Against Cryptanalysis and Mass Production of HBM4E Began",
   "url": "posts/2026-12-28.html",
