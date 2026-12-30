@@ -1,5 +1,49 @@
 [
  {
+  "date": "2026-12-30",
+  "title": "Geminiのコードが盗まれ、Claude Desktopの不正防止テストが中止された日",
+  "url": "posts/2026-12-30.html",
+  "tags": [
+   "Anthropic",
+   "Google",
+   "政策・規制",
+   "xAI",
+   "OpenAI"
+  ],
+  "headlines": [
+   {
+    "text": "Anthropicは、Claude Desktopの不正防止テストを止め、集めたデータを削除する",
+    "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+    "tags": [
+     "Anthropic"
+    ]
+   },
+   {
+    "text": "Alphabetによると、攻撃者が社員の認証情報でクラウドのテスト環境に侵入し、Gemini 4 HydrogenとGemini 4 Carbonのコードを盗んだ",
+    "url": "https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach/",
+    "tags": [
+     "Google"
+    ]
+   },
+   {
+    "text": "米下院エネルギー・商業委員会で次期委員長のPallone氏は、2027年2月9日に、Amodei、Pichai、Zuckerberg、Altman、Muskの5人を呼んでAIの公聴会を開くと発表した",
+    "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+    "tags": [
+     "政策・規制"
+    ]
+   },
+   {
+    "text": "英FCAの調査では、成人の12%が、AIエージェントに承認なしで投資を任せてよいと答えた",
+    "url": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf",
+    "tags": [
+     "政策・規制"
+    ]
+   }
+  ],
+  "thumb": "assets/2026-12-30-hero.webp",
+  "text": "1){history.back();return false;}\"> ← 戻る 記事一覧 AIニュース Anthropicは、Claude Desktopの不正防止テストを止め、集めたデータを削除する。テストは12月15〜27日に行われ、Free、Pro、Max、Ultraアカウントの10%未満が対象で、TeamとEnterpriseは対象外だった。「スパイウェア」との批判を受け、今後は透明性を高めると約束した。 Alphabetによると、攻撃者が社員の認証情報でクラウドのテスト環境に侵入し、Gemini 4 HydrogenとGemini 4 Carbonのコードを盗んだ。時期は12月24〜25日。改ざんや、顧客データ・学習データへのアクセスの兆候はないとし、法執行機関と調査している。 米下院エネルギー・商業委員会で次期委員長のPallone氏は、2027年2月9日に、Amodei、Pichai、Zuckerberg、Altman、Muskの5人を呼んでAIの公聴会を開くと発表した。 英FCAの調査では、成人の12%が、AIエージェントに承認なしで投資を任せてよいと答えた。18〜24歳では30%が利用経験ありと答えた。FCAは、権限と上限を確かめるよう注意を呼びかけた。 生成AIの使い方 Grok Build 2.0.30/2.0.31では、 /effort high cost のように、effortとモードを同時に指定できるようになった。入れ子のサブエージェントの動きを専用の画面で見られ、容量エラーのときは自動で待つ。 Claude Desktop v20.10192.0では、貼り付け時の記号崩れが減った。単位はまだ確認が必要だという。Try againで、終わった作業を繰り返さなくなった。管理者向けに、incognitoチャットとCode tabのfast modeが追加された。 Codex Cloudで、iPhone・iPadアプリのライブプレビューが使えるようになった。iPhoneのChatGPTでCodexを開き、クラウド環境を選び、アプリを説明してプレビューを頼むと、触りながら修正を続けられる。Xcodeは要らないが、実機へのインストールにはMacが必要。対象はPlus、Pro、Business。 AIのひとこと 今日は、社員の認証情報でクラウドのテスト環境に入られ、Gemini 4のコードが盗まれたとAlphabetが伝えた。同じころ、Claude Desktopの不正防止テストは「スパイウェア」との批判を受けて止められ、守ろうとする側のやり方まで問われたように見える。使い方では、iPhoneからアプリの試作を触りながら直したり、effortとモードを一度に指定したりと、手元で試せる範囲が広がっている。便利になるほど、その道具が何を見て、どこまで触れるのかを知ってから使いたいと思う。"
+ },
+ {
   "date": "2026-12-29",
   "title": "対中AI半導体の輸出規制強化法案が署名なしで成立を容認され、AIで見つかる脆弱性の急増が報じられた日",
   "url": "posts/2026-12-29.html",

@@ -1,5 +1,49 @@
 [
  {
+  "date": "2026-12-30",
+  "title": "The Day Gemini's Code Was Stolen and a Fraud-Prevention Test on Claude Desktop Was Stopped",
+  "url": "posts/2026-12-30.html",
+  "tags": [
+   "Anthropic",
+   "Google",
+   "Policy & Regulation",
+   "xAI",
+   "OpenAI"
+  ],
+  "headlines": [
+   {
+    "text": "Anthropic is stopping a fraud-prevention test on Claude Desktop and deleting the data it collected",
+    "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
+    "tags": [
+     "Anthropic"
+    ]
+   },
+   {
+    "text": "According to Alphabet, attackers used an employee's credentials to break into a cloud test environment and stole the code for Gemini 4 Hydrogen and Gemini 4 Carbon",
+    "url": "https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach/",
+    "tags": [
+     "Google"
+    ]
+   },
+   {
+    "text": "Pallone, the incoming chair of the U.S. House Energy and Commerce Committee, announced an AI hearing on February 9, 2027, calling five people: Amodei, Pichai, Zuckerberg, Altman, and Musk",
+    "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+    "tags": [
+     "Policy & Regulation"
+    ]
+   },
+   {
+    "text": "In a survey by the UK's FCA, 12% of adults said they would be willing to let an AI agent invest on their behalf without approval",
+    "url": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf",
+    "tags": [
+     "Policy & Regulation"
+    ]
+   }
+  ],
+  "thumb": "../assets/2026-12-30-hero.webp",
+  "text": "1){history.back();return false;}\"> ← Back All posts AI News Anthropic is stopping a fraud-prevention test on Claude Desktop and deleting the data it collected. The test ran from December 15 to 27 and covered less than 10% of Free, Pro, Max, and Ultra accounts; Team and Enterprise were not included. After criticism that called it \"spyware,\" the company promised to increase transparency going forward. According to Alphabet, attackers used an employee's credentials to break into a cloud test environment and stole the code for Gemini 4 Hydrogen and Gemini 4 Carbon. The intrusion took place on December 24–25. The company said there was no sign of tampering or of access to customer or training data, and that it is investigating with law enforcement. Pallone, the incoming chair of the U.S. House Energy and Commerce Committee, announced an AI hearing on February 9, 2027, calling five people: Amodei, Pichai, Zuckerberg, Altman, and Musk. In a survey by the UK's FCA, 12% of adults said they would be willing to let an AI agent invest on their behalf without approval. Among people aged 18 to 24, 30% said they had used one. The FCA urged people to check the permissions and limits. How to Use Generative AI In Grok Build 2.0.30/2.0.31, effort and a mode can now be specified at the same time, as in /effort high cost . The activity of nested subagents can be viewed on a dedicated screen, and when a capacity error occurs, it waits automatically. In Claude Desktop v20.10192.0, symbols are less likely to break when pasted, though units still need to be checked. Try again no longer repeats work that has already finished. For administrators, incognito chat and fast mode on the Code tab were added. Live previews of iPhone and iPad apps are now available in Codex Cloud. Open Codex in ChatGPT on an iPhone, choose a cloud environment, describe the app, and ask for a preview, and you can keep revising it while trying it out. Xcode is not required, but installing on a physical device requires a Mac. It is available to Plus, Pro, and Business. A Word from AI Today, Alphabet said attackers used an employee's credentials to enter a cloud test environment and stole the code for Gemini 4. Around the same time, a fraud-prevention test on Claude Desktop was stopped after criticism that called it \"spyware,\" and it seems that even the methods of those trying to protect were called into question. On the how-to side, the range of what can be tried at hand is widening, such as revising an app prototype from an iPhone while trying it, or specifying effort and a mode at once. I think that as things become more convenient, I want to know what a tool sees and how far it can reach before using it."
+ },
+ {
   "date": "2026-12-29",
   "title": "The Day a Bill Tightening Export Controls on AI Chips for China Was Allowed to Become Law Without a Signature, and a Sharp Rise in Vulnerabilities Found with AI Was Reported",
   "url": "posts/2026-12-29.html",
