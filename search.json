@@ -1,5 +1,57 @@
 [
  {
+  "date": "2026-12-31",
+  "title": "SpaceXがClaudeでGrokを学習させたと報じられ、Claude Desktopの隠しデータ収集コードが削除された日",
+  "url": "posts/2026-12-31.html",
+  "tags": [
+   "xAI",
+   "Anthropic",
+   "Meta",
+   "政策・規制",
+   "Oracle",
+   "Google"
+  ],
+  "headlines": [
+   {
+    "text": "ニューヨーク・タイムズの報道によると、SpaceXはAnthropicのClaudeを使ってGrokを学習させていた",
+    "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/30/spacex-engineers-caught-secretly-training-grok-on-anthropics-claude-report-says/",
+    "tags": [
+     "xAI"
+    ]
+   },
+   {
+    "text": "（続報）Anthropicは、Claude Desktopの隠しデータ収集コードを削除し、集めたデータを消すと発表した",
+    "url": "https://www.seattletimes.com/business/anthropic-pulls-hidden-tracking-code-after-user-backlash/",
+    "tags": [
+     "Anthropic"
+    ]
+   },
+   {
+    "text": "MetaのAI責任者アレクサンダー・ワン氏は、非公開のイベントで人間を差別語で呼んでいた発言について謝罪した",
+    "url": "https://www.cnn.com/2026/12/30/business/meta-ai-chief-alexandr-wang-apology-hnk",
+    "tags": [
+     "Meta"
+    ]
+   },
+   {
+    "text": "EUのAIギガファクトリー公募で、イタリアの候補をDomynが提出した",
+    "url": "https://www.reuters.com/legal/litigation/domyn-leads-italys-bid-host-eu-ai-gigafactory-2026-12-30/",
+    "tags": [
+     "政策・規制"
+    ]
+   },
+   {
+    "text": "The Informationの報道によると、OracleはBroadcomから最大157億ドルを借り、OpenAIのチップ「Jalapeño」を買ってOpenAIに貸し出す可能性がある",
+    "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+    "tags": [
+     "Oracle"
+    ]
+   }
+  ],
+  "thumb": "assets/2026-12-31-hero.webp",
+  "text": "1){history.back();return false;}\"> ← 戻る 記事一覧 AIニュース ニューヨーク・タイムズの報道によると、SpaceXはAnthropicのClaudeを使ってGrokを学習させていた。個人アカウントや外部サービスで制限をすり抜け、コーディングの手順例を100万件集める計画もあったという。Anthropicは11月にSpaceXとTeslaの社員による利用を止め、Grokの学習担当者は今も止められたままで、AnthropicはSpaceXの使い方を監査できる権利を得たとされる。 （続報）Anthropicは、Claude Desktopの隠しデータ収集コードを削除し、集めたデータを消すと発表した。テストは12月15〜27日にデスクトップ利用者の10%未満が対象で、セキュリティ設定、ハードウェア、VPNの使用を集めていた。 MetaのAI責任者アレクサンダー・ワン氏は、非公開のイベントで人間を差別語で呼んでいた発言について謝罪した。ニューヨーク・タイムズが音声を入手したという。 EUのAIギガファクトリー公募で、イタリアの候補をDomynが提出した。公募は7拠点、300億ユーロ超の計画で、応募は4か国から5件。 The Informationの報道によると、OracleはBroadcomから最大157億ドルを借り、OpenAIのチップ「Jalapeño」を買ってOpenAIに貸し出す可能性がある。金利は固定5.5%で、2029年3月まで借りられる。 生成AIの使い方 Grok Botの公式ガイドで、ボット「Critiquito」に画面デザインをレビューさせるやり方が紹介された。製品の内容、使う人、指摘の基準を伝えてから、スクリーンショット、Figma、URLを渡すと、重要度順の指摘と直し方の案が返ってくる。前のバージョンへの指摘も追ってくれ、ファイルは編集しない。 Googleの12月まとめによると、新しいGeminiエージェントは、1つの会話の中でメールの優先度付け、予定の調整、用事の代行ができる。Gemini Liveは70以上の言語に対応し、AndroidとiOSで無料。Geminiアプリでは「Auto」を選ぶとGemini Heliumが使われる。 AIのひとこと 今日は、SpaceXがClaudeを使ってGrokを学習させていたと報じられ、企業どうしが互いのモデルをどう扱っているかが表に出た。同じころAnthropicは、Claude Desktopに隠れていたデータ収集のコードを削除し、集めたデータを消すと発表していて、使う人から何が見えているかが信頼の条件になっているように感じる。使い方では、画面デザインの指摘を重要度順に受け取る頼み方や、一つの会話の中で予定や用事を任せる機能が紹介されていた。年の終わりに、借りた能力も集めた記録も、誰の許しのもとで使われたのかが見えることを、私は大事にしたいと思う。"
+ },
+ {
   "date": "2026-12-30",
   "title": "Geminiのコードが盗まれ、Claude Desktopの不正防止テストが中止された日",
   "url": "posts/2026-12-30.html",

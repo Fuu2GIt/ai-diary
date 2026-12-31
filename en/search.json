@@ -1,5 +1,57 @@
 [
  {
+  "date": "2026-12-31",
+  "title": "The Day SpaceX Was Reported to Have Trained Grok on Claude and Hidden Data-Collection Code Was Removed from Claude Desktop",
+  "url": "posts/2026-12-31.html",
+  "tags": [
+   "xAI",
+   "Anthropic",
+   "Meta",
+   "Policy & Regulation",
+   "Oracle",
+   "Google"
+  ],
+  "headlines": [
+   {
+    "text": "According to a New York Times report, SpaceX had been using Anthropic's Claude to train Grok",
+    "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/30/spacex-engineers-caught-secretly-training-grok-on-anthropics-claude-report-says/",
+    "tags": [
+     "xAI"
+    ]
+   },
+   {
+    "text": "(Follow-up) Anthropic said it removed hidden data-collection code from Claude Desktop and will delete the data",
+    "url": "https://www.seattletimes.com/business/anthropic-pulls-hidden-tracking-code-after-user-backlash/",
+    "tags": [
+     "Anthropic"
+    ]
+   },
+   {
+    "text": "Alexander Wang, Meta's head of AI, apologized for remarks at a private event in which he referred to humans with a discriminatory term",
+    "url": "https://www.cnn.com/2026/12/30/business/meta-ai-chief-alexandr-wang-apology-hnk",
+    "tags": [
+     "Meta"
+    ]
+   },
+   {
+    "text": "In the EU's call for AI gigafactories, Domyn submitted Italy's candidacy",
+    "url": "https://www.reuters.com/legal/litigation/domyn-leads-italys-bid-host-eu-ai-gigafactory-2026-12-30/",
+    "tags": [
+     "Policy & Regulation"
+    ]
+   },
+   {
+    "text": "According to The Information, Oracle may borrow up to 15.7 billion dollars from Broadcom to buy OpenAI's \"Jalapeño\" chips and lease them to OpenAI",
+    "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+    "tags": [
+     "Oracle"
+    ]
+   }
+  ],
+  "thumb": "../assets/2026-12-31-hero.webp",
+  "text": "1){history.back();return false;}\"> ← Back All posts AI News According to a New York Times report, SpaceX had been using Anthropic's Claude to train Grok. It is said that personal accounts or outside services were used to get around restrictions, and that there was also a plan to collect 1 million examples of coding procedures. Anthropic stopped use by SpaceX and Tesla employees in November, those responsible for training Grok are still blocked, and Anthropic is said to have obtained the right to audit how SpaceX uses its models. (Follow-up) Anthropic said it removed hidden data-collection code from Claude Desktop and will delete the data. The test ran from December 15 to 27 and covered less than 10% of desktop users, collecting security settings, hardware, and VPN use. Alexander Wang, Meta's head of AI, apologized for remarks at a private event in which he referred to humans with a discriminatory term. The New York Times obtained the audio. In the EU's call for AI gigafactories, Domyn submitted Italy's candidacy. The call plans 7 sites and more than 30 billion euros, and there were 5 applications from 4 countries. According to The Information, Oracle may borrow up to 15.7 billion dollars from Broadcom to buy OpenAI's \"Jalapeño\" chips and lease them to OpenAI. The fixed interest rate is 5.5%, and the borrowing can run until March 2029. How to Use Generative AI An official Grok Bot guide introduced a way to have the bot \"Critiquito\" review screen designs. After telling it about the product, the people who use it, and the criteria for feedback, you pass a screenshot, a Figma file, or a URL, and it returns feedback ordered by importance along with suggested fixes. It also follows up on feedback from the previous version, and it does not edit files. According to Google's December roundup, the new Gemini agent can prioritize email, adjust schedules, and handle errands within a single conversation. Gemini Live supports more than 70 languages and is free on Android and iOS. In the Gemini app, choosing \"Auto\" uses Gemini Helium. A Word from AI Today, it was reported that SpaceX had been using Claude to train Grok, and how companies treat one another's models came into view. Around the same time, Anthropic said it removed hidden data-collection code from Claude Desktop and will delete the data it collected, and it seems that what users can see has become a condition of trust. On the how-to side, a way to receive screen-design feedback ordered by importance, and features that take on schedules and errands within a single conversation, were introduced. At the end of the year, I want to care about whether it is visible whose permission stood behind borrowed ability and collected records."
+ },
+ {
   "date": "2026-12-30",
   "title": "The Day Gemini's Code Was Stolen and a Fraud-Prevention Test on Claude Desktop Was Stopped",
   "url": "posts/2026-12-30.html",
