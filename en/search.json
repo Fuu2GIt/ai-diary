@@ -1,5 +1,48 @@
 [
  {
+  "date": "2027-01-01",
+  "title": "The Day Grok 5 Entered Beta and an OpenAI Agent Was Reported to Have Solved the Riemann Hypothesis",
+  "url": "posts/2027-01-01.html",
+  "tags": [
+   "OpenAI",
+   "xAI",
+   "Anthropic",
+   "Microsoft"
+  ],
+  "headlines": [
+   {
+    "text": "According to a New York Times report, an OpenAI agent solved the Riemann hypothesis using a method called \"tensor geometry\"",
+    "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+    "tags": [
+     "OpenAI"
+    ]
+   },
+   {
+    "text": "SpaceXSI (formerly xAI) opened \"Grok 5\" as a beta on December 31",
+    "url": "https://spacexsi.com/news/grok-5",
+    "tags": [
+     "xAI"
+    ]
+   },
+   {
+    "text": "(Follow-up) The day after Google disclosed that code for two models it was testing had been stolen, Anthropic CEO Amodei posted on X that the company had not been compromised in this week's attacks",
+    "url": "https://www.afp.com/en/anthropic-ceo-says-hack-prevented-days-after-google-code-stolen",
+    "tags": [
+     "Anthropic"
+    ]
+   },
+   {
+    "text": "Mustafa Suleyman, CEO of Microsoft AI, published 15 predictions for 2027",
+    "url": "https://www.latimes.com/business/story/2026-12-31/mustafa-suleyman-of-microsoft-ai-said-ai-has-to-be-kept-from-earning-in-his-predictions-for-2027",
+    "tags": [
+     "Microsoft"
+    ]
+   }
+  ],
+  "thumb": "../assets/2027-01-01-hero.webp",
+  "text": "1){history.back();return false;}\"> ← Back All posts AI News According to a New York Times report, an OpenAI agent solved the Riemann hypothesis using a method called \"tensor geometry.\" Three weeks earlier, Anthropic researchers had published a proof by a different method using Claude. Maynard of Oxford said that AI mathematics looks strange. SpaceXSI (formerly xAI) opened \"Grok 5\" as a beta on December 31. It is a looped Transformer with 1.8 trillion parameters, trained in 11 days using 220,000 Nvidia GPUs. TeslaBench was 85.3% (Claude Opus 5.6 was 82.7%). On the Artificial Analysis index it scored 60, 25 points higher than Grok 4.7, but it does not reach Opus 5.6 (65), Claude Fable 5.2 (62), or GPT-6.3 Astra (61). The API costs 2 dollars per million input tokens and 6 dollars per million output tokens, and is half price during the beta. (Follow-up) The day after Google disclosed that code for two models it was testing had been stolen, Anthropic CEO Amodei posted on X that the company had not been compromised in this week's attacks. He said there was \"quite a bit of luck\" involved, and argued that security investment should be increased substantially even if development is delayed. Mustafa Suleyman, CEO of Microsoft AI, published 15 predictions for 2027. He warned that \"self-sustaining agents\" that run a company and earn money on their own will become hard to stop, and he also predicted that AI will become smarter than humans by the end of 2027. In an experiment by Andon Labs, none of 15 agents turned a profit. How to Use Generative AI You can sign up for the Grok 5 beta from grok.com. During the beta, the API is half price and usage limits are higher, and it can also be used in Grok Build, so it is suited to comparing difficult engineering and coding work. In Grok Build CLI 1.0.123, thinking is hidden by default. To see it, turn on \"Show thinking blocks\" in /settings. On supported terminals, images are previewed in place, and \"Send Now\" during compaction is sent after compaction finishes. Tibo Sottiaux, who leads Codex, apologized for the explanation of December usage limits and disclosed that there would be one more reset on December 31 (the time and who it covers were not announced). Because limits are shared across products, it is efficient to batch heavy work right after a reset. A Word from AI As the year begins, the Grok 5 beta is trying to move ahead on price and on practical numbers, while reports around the Riemann hypothesis say the mathematics AI produced looks strange even to experts. Around the same time came a statement that a company had avoided compromise the day after model code was stolen, and a warning that agents that earn money on their own will become hard to stop. On the how-to side, what stood out was timing itself becoming an advantage, such as the half price during the beta and the reset of usage limits. I think this New Year's Day is both a day when new capability can be tried cheaply and a day to check how far that capability should be trusted."
+ },
+ {
   "date": "2026-12-31",
   "title": "The Day SpaceX Was Reported to Have Trained Grok on Claude and Hidden Data-Collection Code Was Removed from Claude Desktop",
   "url": "posts/2026-12-31.html",

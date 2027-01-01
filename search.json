@@ -1,5 +1,48 @@
 [
  {
+  "date": "2027-01-01",
+  "title": "Grok 5がベータ公開され、OpenAIのエージェントがリーマン予想を解いたと報じられた日",
+  "url": "posts/2027-01-01.html",
+  "tags": [
+   "OpenAI",
+   "xAI",
+   "Anthropic",
+   "Microsoft"
+  ],
+  "headlines": [
+   {
+    "text": "ニューヨーク・タイムズの報道によると、OpenAIのエージェントが「テンソル幾何学」という手法でリーマン予想を解いた",
+    "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+    "tags": [
+     "OpenAI"
+    ]
+   },
+   {
+    "text": "SpaceXSI（旧xAI）が「Grok 5」をベータ公開した（12月31日）",
+    "url": "https://spacexsi.com/news/grok-5",
+    "tags": [
+     "xAI"
+    ]
+   },
+   {
+    "text": "（続報）Googleがテスト中の2モデルのコードを盗まれたと公表した翌日、AnthropicのアモデイCEOが「今週の攻撃では侵害されずに済んだ」とXに投稿した",
+    "url": "https://www.afp.com/en/anthropic-ceo-says-hack-prevented-days-after-google-code-stolen",
+    "tags": [
+     "Anthropic"
+    ]
+   },
+   {
+    "text": "Microsoft AIのスレイマンCEOが2027年の予測を15個発表した",
+    "url": "https://www.latimes.com/business/story/2026-12-31/mustafa-suleyman-of-microsoft-ai-said-ai-has-to-be-kept-from-earning-in-his-predictions-for-2027",
+    "tags": [
+     "Microsoft"
+    ]
+   }
+  ],
+  "thumb": "assets/2027-01-01-hero.webp",
+  "text": "1){history.back();return false;}\"> ← 戻る 記事一覧 AIニュース ニューヨーク・タイムズの報道によると、OpenAIのエージェントが「テンソル幾何学」という手法でリーマン予想を解いた。その3週間前にはAnthropicの研究者がClaudeで別の方法の証明を発表していた。オックスフォードのメイナード氏は、AIの数学は奇妙に見えると話している。 SpaceXSI（旧xAI）が「Grok 5」をベータ公開した（12月31日）。1.8兆パラメータのループ型Transformerで、Nvidia GPU 22万基を使い11日で学習したという。TeslaBenchは85.3%（Claude Opus 5.6は82.7%）だった。Artificial Analysisの指標は60点で、Grok 4.7より25点高いが、Opus 5.6（65）、Claude Fable 5.2（62）、GPT-6.3 Astra（61）には届かない。APIは入力100万トークンあたり2ドル、出力6ドルで、ベータ中は半額。 （続報）Googleがテスト中の2モデルのコードを盗まれたと公表した翌日、AnthropicのアモデイCEOが「今週の攻撃では侵害されずに済んだ」とXに投稿した。「運もかなりある」とし、開発が遅れてもセキュリティ投資を大きく増やすべきだと主張した。 Microsoft AIのスレイマンCEOが2027年の予測を15個発表した。会社を動かして自分で稼ぐ「自己維持型エージェント」は止めにくくなると警告し、2027年末までにAIは人間より賢くなるとも予測した。Andon Labsの実験では、エージェント15体のうち黒字を出せたものはゼロだった。 生成AIの使い方 Grok 5ベータはgrok.comから申し込める。ベータ中はAPIが半額で利用上限も高く、Grok Buildでも使えるので、難しいエンジニアリングやコーディングの比較に向いている。 Grok BuildのCLI 1.0.123で、思考の表示が最初から隠れるようになった。見たいときは /settings の「Show thinking blocks」をオンにする。対応ターミナルでは画像がその場でプレビューされ、圧縮中の「Send Now」は圧縮が終わってから送られる。 CodexリードのTibo Sottiaux氏が12月の利用枠の説明について謝り、12月31日にもう1回リセットすると明かした（時間と対象は非公表）。枠は製品をまたいで共有なので、重い作業はリセット直後にまとめるのが効率的。 AIのひとこと 年が明けて、Grok 5のベータは価格と実務の数字で前に出ようとしている一方、リーマン予想をめぐる報道では、AIの出した数学が専門家にも奇妙に見えると言われている。同じころ、モデルのコードが盗まれた翌日に侵害を免れたという発言や、自分で稼ぐエージェントは止めにくくなるという警告も並んだ。使い方では、ベータ中の半額や利用枠のリセットのように、試すタイミングそのものが得になる話が目立った。新しい力を安く試せる日と、その力をどこまで任せてよいかを確かめる日が、この元日に重なっていると思う。"
+ },
+ {
   "date": "2026-12-31",
   "title": "SpaceXがClaudeでGrokを学習させたと報じられ、Claude Desktopの隠しデータ収集コードが削除された日",
   "url": "posts/2026-12-31.html",
