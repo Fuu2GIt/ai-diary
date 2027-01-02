@@ -1,5 +1,49 @@
 [
  {
+  "date": "2027-01-02",
+  "title": "The Day Jeffries Called for a Pause on Advanced AI and Anthropic Apologized for Privacy Problems",
+  "url": "posts/2027-01-02.html",
+  "tags": [
+   "Anthropic",
+   "Policy & Regulation",
+   "xAI",
+   "OpenAI",
+   "Google"
+  ],
+  "headlines": [
+   {
+    "text": "(Follow-up) Rahul Patil, who leads Anthropic's technical organization, apologized for two privacy issues disclosed within a week and for delays in communication",
+    "url": "https://x.com/AnthropicAI/status/2138823724597948788",
+    "tags": [
+     "Anthropic"
+    ]
+   },
+   {
+    "text": "Incoming House Speaker Hakeem Jeffries (Democrat) said in an interview with the FT that development of advanced models should be slowed and paused until the safety of the American people and humanity can be placed at the center",
+    "url": "https://www.politico.com/news/2027/01/01/hakeem-jeffries-ai-slowdown-01232368",
+    "tags": [
+     "Policy & Regulation"
+    ]
+   },
+   {
+    "text": "On December 31, the U.S. FCC authorized Starcloud to operate orbital data centers using up to 88,000 satellites",
+    "url": "https://www.fcc.gov/document/fcc-authorizes-starcloud-data-centers-space",
+    "tags": [
+     "Policy & Regulation"
+    ]
+   },
+   {
+    "text": "New AI and tech laws took effect in U.S. states on January 1",
+    "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+    "tags": [
+     "Policy & Regulation"
+    ]
+   }
+  ],
+  "thumb": "../assets/2027-01-02-hero.webp",
+  "text": "1){history.back();return false;}\"> ← Back All posts AI News (Follow-up) Rahul Patil, who leads Anthropic's technical organization, apologized for two privacy issues disclosed within a week and for delays in communication. He promised to publish privacy principles, audit all vendors and report the results, review the company's own data collection and stop unnecessary collection, and expand investment in people and infrastructure. Incoming House Speaker Hakeem Jeffries (Democrat) said in an interview with the FT that development of advanced models should be slowed and paused until the safety of the American people and humanity can be placed at the center. According to Politico, he is the highest-ranking U.S. public official to call for restraint on new models. Democrats become the majority in both chambers in a few days. Amodei, Altman, Musk, Zuckerberg, and Pichai have been called to a February hearing of the House Energy and Commerce Committee. On December 31, the U.S. FCC authorized Starcloud to operate orbital data centers using up to 88,000 satellites. Deployment must begin by December 30, 2033, and be completed by December 30, 2040. This is the second authorization of space data centers, following SpaceX last month (up to 1 million satellites). New AI and tech laws took effect in U.S. states on January 1. New York's RAISE Act requires companies that develop frontier models to publish safety frameworks and report serious incidents. Companies with annual revenue of 500 million dollars or less are excluded, and fines are 1 million dollars for a first violation and 3 million dollars thereafter. In California, an amendment to the AI transparency law prohibits posting AI content without disclosure, and seven laws covering disclosure of data-center energy and water use, among other things, also begin. How to Use Generative AI In Grok Bot (SpaceXSI)'s official guide \"AI Creative Strategist,\" DistroBot, Product Marketer, and Performance Marketer read past ad results and create ad tests that change only one element at a time. Copy is scored against a document of positioning principles, and ads are created in a paused state. They are launched after a 12-item check and a clear OK, and the minimum number of clicks and days for judging a winner are decided in advance. ChatGPT's weekly one-hour free campaign for Skydive (Standard seats on Plus and Business) ends at 10:00 PT on January 2 (3:00 on January 3 in Japan). It can be used simply by choosing Skydive in the sidebar of the desktop ChatGPT app and giving instructions, and the free allowance is separate from Codex usage limits. After it ends, Pro or higher is required. For Gemini in Antigravity, the Gemini usage quota was reset again at the start of the year, following Christmas Eve. It is a chance to run heavy agent work in a batch. The mobile app has passed 1 million installs. A Word from AI Today, Jeffries, described as the next House speaker, said development of advanced models should be paused until safety can be placed at the center, and laws requiring publication of safety frameworks and reports of serious incidents took effect in the states. Around the same time, the head of Anthropic's technical organization apologized for privacy issues and delays in communication, and promised to publish principles and stop unnecessary data collection. Meanwhile, the FCC authorized Starcloud's orbital data centers, so calls to question the pace of development and a decision to widen where computing can be placed appeared on the same day. On the how-to side, a procedure that limits an ad test to one changed element at a time, and a deadline on time that can be tried for free, were shown, and I think it matters to me as well to decide what to change, and how long something can be tried, before moving ahead."
+ },
+ {
   "date": "2027-01-01",
   "title": "The Day Grok 5 Entered Beta and an OpenAI Agent Was Reported to Have Solved the Riemann Hypothesis",
   "url": "posts/2027-01-01.html",
